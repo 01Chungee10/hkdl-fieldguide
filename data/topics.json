@@ -211,22 +211,22 @@
     "id": "passport-pixar",
     "title": "픽사 매직 패스포트 구매와 메달 수령",
     "group": "미션·스탬프",
-    "summary": "공식 안내는 스탬프 세트를 완성하면 픽사 미스터리 메달을 받을 수 있다고 설명한다. 구매 전 그날의 보상 재고와 마지막 교환 시간을 먼저 확인한다.",
+    "summary": "아이와 함께 픽사 매직 패스포트에 파크 곳곳의 도장을 모은다. 모든 도안을 완성하면 픽사 미스터리 메달리온을 받을 수 있다.",
     "steps": [
-      "Main Street Collectibles에서 “Is the Pixar Magic Passport available today? Where and by what time can we redeem the medallion?”이라고 묻는다.",
-      "아이마다 메달을 원하면 완성한 책 한 권당 보상 수량을 확인한 뒤 구매한다. 현지 팬매체의 출시 당시 가격은 권당 HK$149였다.",
-      "책의 순서·지정 페이지에 맞춰 기계와 수동 스탬프를 이용하고 야외 카트가 닫혔으면 가까운 상품점 직원에게 묻는다.",
-      "현지 팬매체가 안내한 교환처 Main Street Collectibles에서 완성된 책을 보여 준다. 보상 시간·가격·재고의 12월 공지는 미확인."
+      "입장하면 메인 스트리트 컬렉터블즈(Main Street Collectibles · 大街精品店) 계산대에서 “Where can I buy the Pixar Magic Passport today? Where and by what time can we redeem the medallion?”이라고 묻는다.",
+      "픽사 로고가 있는 책을 고른다. 2026년 6월 현지 출시가는 한 권 HK$149, 두 권 HK$298. 오늘 판매가와 책 한 권당 보상 수량을 확인한다. 리조트 공식 결제수단에는 홍콩달러 현금, 비자·마스터카드, 옥토퍼스가 있다.",
+      "첫 수동 도장은 센터 스트리트 부티크로 표기된 위치에서 찍는다. 공식 지도에서 메인 스트리트 컬렉터블즈 매장과 같은 자리에 찍힌 핀이다. 가까운 엠포리엄 쪽 큐리오시티 숍은 키오스크, 코너 카페에서 성 쪽으로 더 가면 보이는 캐슬 뷰 기프트 야외 카트는 수동이다.",
+      "키오스크는 도안이 같은 책장을 홈에 넣고, 수동 기기는 책을 맞춘 뒤 손잡이를 누른다. 카트가 닫혔으면 가장 가까운 상품 매장에 빈 도안을 보여 준다.",
+      "모든 도안을 채워 완성한 책을 아침에 확인한 카운터에 보여 준다. 현지 출시 보도와 7월 방문 영상에서 안내한 메인 스트리트 컬렉터블즈가 교환 문의처다."
     ],
     "items": [
       "공식 파크 지도 또는 내려받은 지도",
       "스탬프 책·보상용 작은 지퍼백"
     ],
     "facts": [
-      "2026년 6월 개편, 공식 페이지에 별도 판매 종료일 미기재. Pixar Summer Fest의 행사 종료일(8.31)을 상품 철수일로 단정할 수 없다.",
-      "공식 사이트는 영문·번체 모두 16행(키오스크 7, 수동 9). 6월 현지 팬매체는 17곳, 42쪽이라고 기록한다. 책 실물과 그날 직원 안내를 우선한다.",
-      "예전 20주년판 HK$129·14개·Center Street Boutique 보상 안내는 별도 판본. 개편판 판매 후보 The Curiosity Shop와 Castle View Gifts는 당일 재고 확인.",
-      "Pixar Pals Snapshot Set은 개인화용 유료 추가 상품이다."
+      "도장을 찍는 곳은 현행 공식 지도에 16곳(키오스크 7, 수동 9)으로 표시된다. 구매할 때 책 안쪽의 도안과 교환 조건을 확인한다.",
+      "개인 수첩에도 도장을 찍어도 되는지는 현장 직원에게 묻는다. 공식 메달은 매직 패스포트 완성 보상이다.",
+      "픽사 친구들 사진 스티커 세트(Pixar Pals Snapshot Set)는 선택 구매 상품이다."
     ],
     "places": [
       "Main Street Collectibles",
@@ -235,6 +235,14 @@
     ],
     "status": "공식 확인 · 가격/교환처는 현지 보도 · 여행 기간 재고 미확인",
     "sources": [
+      {
+        "title": "매직 패스포트 · 공식 한국어 안내",
+        "url": "https://www.hongkongdisneyland.com/ko/guest-services/magic-passport/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-04",
+        "note": "픽사판 스탬프 기기 16곳과 휴무 카트 대체 수령 안내"
+      },
       {
         "title": "Magic Passport · 현재 영문 목록",
         "url": "https://www.hongkongdisneyland.com/guest-services/magic-passport/",
@@ -276,14 +284,6 @@
         "note": "과거 20주년판 실사 안내. 2026년 6월 11일 갱신"
       },
       {
-        "title": "We4 Travel · 현지 패스포트 구매 경험",
-        "url": "https://we4-travel.com/disney-momentous/comment-page-1/",
-        "date": "2026-09",
-        "visit": null,
-        "checked": "2026-12-04",
-        "note": "개별 방문 블로그. 판매처는 과거 버전과 함께 소개"
-      },
-      {
         "title": "Pixar Magic Passport Guide · 녹색 기계 10:50",
         "url": "https://www.youtube.com/watch?v=cswyW5RZJBM&t=650s",
         "date": "2026-07-01",
@@ -298,6 +298,22 @@
         "visit": null,
         "checked": "2026-12-04",
         "note": "실제 영상 프레임. 완성한 책과 픽사 공 모양 케이스를 카운터에서 보여 준다. 12월 지급 재고·시각은 미확인"
+      },
+      {
+        "title": "메인 스트리트 컬렉터블즈 · 공식 매장 안내",
+        "url": "https://www.hongkongdisneyland.com/ko/shops/main-street-collectibles/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-04",
+        "note": "매장 이름·위치·운영시간 조회"
+      },
+      {
+        "title": "홍콩 디즈니랜드 · 현장 결제 안내",
+        "url": "https://www.hongkongdisneyland.com/guest-services/visiting-hong-kong/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-04",
+        "note": "현금, 신용카드, 옥토퍼스 등 리조트 결제수단"
       }
     ]
   },
@@ -307,19 +323,19 @@
     "group": "미션·스탬프",
     "summary": "입구에서 출발해 서쪽 구역을 돌아 동쪽 Tomorrowland를 거쳐 Main Street로 돌아오는 가족 추천 순서다. 구역 내 기계는 책 그림과 공식 지도를 대조한다.",
     "steps": [
-      "Main Street에서 The Curiosity Shop(키오스크), Castle View Gifts·Center Street Boutique(수동) 확인.",
+      "타운 스퀘어에서 성 방향으로 걷는다. 메인 스트리트 컬렉터블즈에서 책과 교환 시간을 문의 → 공식 지도상 같은 위치인 Center Street Boutique에서 수동 도장 → 근처 엠포리엄의 The Curiosity Shop에서 키오스크 → 성 방향 Castle View Gifts 야외 카트에서 수동 도장.",
       "Adventureland의 Professor Porter’s Trading Post(키오스크), Tropical Traders(수동) → Grizzly Gulch의 Assay Office·기차 다리 인근(키오스크).",
       "Mystic Point의 The Archive Shop(키오스크) → Toy Story Land의 Andy’s Engine·Andy’s Toy Box(수동).",
-      "World of Frozen의 Travelling Traders(수동) → Fantasyland의 it’s a small world(키오스크)·Fantasyland Merchandise Cart(수동 동명 두 행).",
-      "Tomorrowland의 Expo Shop(키오스크)·Tomorrowland Merchandise Cart(수동) → Main Street에서 보상 확인."
+      "Fantasyland의 it’s a small world(키오스크)·상품 카트 두 곳(수동), World of Frozen의 Travelling Traders(수동). 판타지 가든 쪽과 매드 해터 티컵 쪽 카트를 모두 들른다.",
+      "투모로우랜드 엑스포 숍(키오스크)과 오비트론 근처 상품 카트(수동)를 들른다. 메인 스트리트로 돌아와 구매할 때 확인한 교환처에 완성한 책을 제시한다."
     ],
     "items": [
       "책 실물·검정 펜",
       "구역별 인쇄 목록"
     ],
     "facts": [
-      "Fantasyland Merchandise Cart 두 행은 공식 지도상 별도 지점 ID(poi2423499·poi2423500)다. 위치·도안은 공식 지도와 책 그림을 대조한다. 출시 기사에 언급된 추가 17번째 지점의 현재 운영 여부는 미확인.",
-      "가족 추천 순서이며 확정 최소거리·예상 완주시간 자료는 없다. 마감을 확인하고 오래 기다려야 하는 기구는 다음 방문으로 미룬다."
+      "판타지랜드의 같은 이름 상품 카트 두 곳은 서로 다른 공식 지도 지점이다. 한 곳은 판타지 가든 쪽, 한 곳은 매드 해터 티컵 쪽이다.",
+      "총 소요시간에는 걷는 시간 외에도 도장을 찍고 상점에서 교환하는 시간이 든다. 두 번째 파크 날까지 나누어 모으려면 메달 교환 기한을 구매할 때 확인한다."
     ],
     "places": [
       "The Curiosity Shop",
@@ -1463,7 +1479,7 @@
       "개인 영문 주소·우편번호·펜"
     ],
     "facts": [
-      "Disney Parks Blog가 우체통 위치와 엽서 발송 기능을 안내한다. 2026년 12월 국제우편 요금과 마감·도착 시점은 현장 문의. 무료 스탬프 패스포트와 별개다."
+      "Disney Parks Blog가 우체통 위치와 엽서 발송 기능을 안내한다. 2026년 12월 국제우편 요금과 마감·도착 시점은 현장 문의."
     ],
     "places": [
       "Tick Tock Toys & Collectibles",

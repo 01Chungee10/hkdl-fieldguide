@@ -76,8 +76,26 @@ sheet('themes.svg','서쪽과 동쪽, 두 번의 파크 산책','실선은 서�
 names={1:'어세이 오피스',2:'잇츠 어 스몰 월드',3:'포터 교수 교역소',4:'아카이브 숍',5:'큐리오시티 숍',6:'엑스포 숍',7:'그리즐리 걸치 철교',8:'앤디스 엔진',9:'캐슬 뷰 기프트',10:'센터 스트리트 부티크',11:'판타지랜드 카트 A',12:'판타지랜드 카트 B',13:'투모로우랜드 카트',14:'트래블링 트레이더스',15:'트로피컬 트레이더스',16:'앤디의 장난감 상자'}
 stops=[(k,names[int(k.split('-')[1])] if k.startswith('stamp-')else '메인 스트리트 컬렉터블스 · 수령 문의')for k in rr['collect']['stops']]
 sheet('collect.svg','패스포트 스탬프 16곳과 보상 문의처','공식 지도의 각 기기 위치입니다. 번호는 도보거리를 줄이기 위해 계산한 추천 순서입니다.',P,stops,['collect'],['실제 기기·책자와 동일한 수의 도장이 필요한지','구매 시 먼저 확인하세요. 야외 카트가 닫히면','가까운 상품 판매점에 문의하세요.'])
-trip=[('city-hall','시청 · 생일 배지 문의'),('shops/main-street-collectibles','메인 스트리트 컬렉터블스'),('shops/disney-gamers-and-collectors-fair','더 파빌리온 · 컬렉터 페어'),('dining/hong-kong-disneyland-park/tahitian-terrace','타히티안 테라스'),('attractions/jungle-river-cruise','정글 리버 크루즈'),('park-gate','파크 정문'),('attractions/frozen-ever-after','겨울왕국 에버 애프터'),('dining/hong-kong-disneyland-park/golden-crocus-inn','골든 크로커스 인'),('attractions/its-a-small-world','잇츠 어 스몰 월드'),('attractions/castle-magical-dreams','캐슬 오브 매지컬 드림')]
-sheet('routes.svg','첫날과 둘째 날의 파크 동선','실선은 첫날, 점선은 둘째 날입니다. 주요 목적지에 지도 번호를 붙였습니다.',P,trip,['day-one','day-two'],['첫날 순서   ① → ② → ③ → ④ → ⑤ → ⑥','둘째 날 순서   ⑦ → ⑧ → ⑨ → ⑩ → ②','보행시간은 분당 40–70m를 가정한 추정치.','시설 대기·식사·관람 시간은 별도입니다.'])
+trip=[
+ ('park-gate','파크 정문'),
+ ('city-hall','시청 · 생일 배지 문의'),
+ ('shops/main-street-collectibles','메인 스트리트 컬렉터블스'),
+ ('shops/disney-gamers-and-collectors-fair','더 파빌리온 · 컬렉터 페어'),
+ ('dining/hong-kong-disneyland-park/wayfinders-table','웨이파인더즈 테이블'),
+ ('entertainment/festival-of-the-lion-king','페스티벌 오브 라이온 킹'),
+ ('attractions/jungle-river-cruise','정글 리버 크루즈'),
+ ('attractions/frozen-ever-after','겨울왕국 에버 애프터'),
+ ('dining/hong-kong-disneyland-park/golden-crocus-inn','골든 크로커스 인'),
+ ('attractions/fantasy-gardens','판타지 가든 · 가챠 매직'),
+ ('entertainment/mickey-and-the-wondrous-book','디즈니 스토리북 극장'),
+ ('town-square','타운 스퀘어 · 퍼레이드 관람 예시'),
+ ('entertainment/christmas-tree-lighting-ceremony','메인 스트리트 · 트리 점등'),
+ ('hub','성 앞 광장 · 모멘터스 관람 예시')]
+sheet('routes.svg','12월 18·19일 파크 도보 지도','실선은 18일, 점선은 19일입니다. 점선과 실선은 같은 입구에서 출발해 정문으로 돌아옵니다.',P,trip,['day-one','day-two'],
+ ['18일  1 · 2 · 3 · 4 · 5 · 6 · 7 · 1',
+  '19일  1 · 8 · 9 · 10 · 11 · 12 · 13 · 14 · 1',
+  '18일 ⑥·⑦은 선택, 총거리는 둘 다 방문할 때.',
+  '19일 ⑪은 공연 선택 시. 식사·대기·셔틀 별도.'])
 
 pinpoints=[('shops/main-street-collectibles','메인 스트리트 컬렉터블스 · 교환 문의'),('shops/professor-porters-trading-post','포터 교수 교역소 · 과거 보드'),('shops/disney-gamers-and-collectors-fair','더 파빌리온 · 페어 기간 교환'),('shops/archive-shop','아카이브 숍 · 판매·과거 보드'),('shops/pooh-corner','푸 코너 · 과거 보드'),('shops/space-traders','스페이스 트레이더스 · 과거 보드'),('shops/emporium','엠포리움 · 핀 판매')]
 sheet('pins.svg','핀을 사고 교환할 곳','판매처·기간 한정 행사·과거 교환 보드의 운영 근거를 구분했습니다.',P,pinpoints,['pins'],['② ④ ⑤ ⑥은 2026년 1월 게시 영상에 등장.','12월에 보드와 시간표가 유지되는지 확인.','③ 페어 기간은 10월 10일–12월 18일.','⑦은 판매처로 안내된 상점입니다.'])

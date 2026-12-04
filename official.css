@@ -1,0 +1,26 @@
+.disney-facts, .disney-board { margin: 1.35rem 0 1.7rem; }
+.disney-facts h2, .disney-board h2 { margin: 0 0 .8rem; }
+.disney-facts h3, .disney-board h3 { font-size: 1.03rem; margin: 1.1rem 0 .5rem; }
+.disney-board>p { margin: .45rem 0 .8rem; }
+.disney-times, .disney-conditions { margin: .45rem 0 .9rem; }
+.disney-times>div, .disney-conditions>div { display:grid; grid-template-columns: minmax(6.6rem,25%) 1fr; border-bottom:1px solid var(--rule); gap:.65rem; padding:.5rem 0; }
+.disney-times dt, .disney-conditions dt { font-weight:650; }
+.disney-times dd, .disney-conditions dd { margin:0; }
+.disney-times dd { font-variant-numeric:tabular-nums; }
+.disney-facts .disney-locations { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:0 1rem; margin:.3rem 0; }
+.disney-locations a { display:inline-block; padding:.2rem 0; }
+.disney-facts a, .disney-board a { text-decoration: underline; text-underline-offset:.15em; }
+.disney-citations { color:var(--muted); font-size:.8rem; }
+.disney-board table { border-collapse:collapse; width:100%; margin:.8rem 0; }
+.disney-board th, .disney-board td { border-bottom:1px solid var(--rule); text-align:left; padding:.5rem; vertical-align:top; }
+.disney-board thead { background:var(--wash); }
+.disney-board tbody th { font-weight:550; }
+.disney-board td { font-variant-numeric:tabular-nums; }
+.disney-service-cards { list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.disney-service-cards li { border-top:2px solid var(--teal); padding:.65rem 0; }
+.disney-service-cards p { margin:.35rem 0; }
+@media (max-width: 620px) {
+ .disney-board table { font-size:.88rem; }
+ .disney-board th, .disney-board td { padding:.45rem .25rem; }
+ .disney-service-cards { grid-template-columns:1fr; gap:.25rem; }
+}

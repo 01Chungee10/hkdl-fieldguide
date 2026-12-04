@@ -101,7 +101,7 @@ osm('first-aid','n',3596009079,'First Aid','응급지원 · 메인 스트리트'
 osm('baby-care','n',3599495438,'Baby Care Center','베이비 케어 센터 · 메인 스트리트','service','공식 목록에 그리즐리 걸치 지점도 있습니다.',C+'guest-services/baby-care-center/')
 osm('town-square','w',160185413,'Town Square','타운 스퀘어 · 지붕 있는 쉼터','rest')
 osm('hub','w',160650648,'The Hub','성 앞 중앙 광장','show','공연 관람 지점은 펜스 및 통제에 따라 바뀝니다.')
-osm('center-street','n',3595998837,'Center Street Boutique','센터 스트리트 부티크','stamp','패스포트 공식 목록에 이 지점이 남아 있습니다. 당일 매장명을 확인하세요.')
+osm('center-street','n',3595998837,'Center Street Boutique','센터 스트리트 부티크','shop','패스포트 공식 목록에 이 지점이 남아 있습니다. 당일 매장명을 확인하세요.')
 for i,t in node_tags.items():
     if not boxcheck(nodes[i],resort) or t.get('access')in ('private','no'):continue
     cat={'toilets':'toilet','drinking_water':'water','bench':'rest'}.get(t.get('amenity'))
@@ -169,7 +169,9 @@ for alias,ko,cat,note,link in [
  ('pavilion-gifts','파빌리온 기프트 · 앤트맨 미션 문의','mission','패스포트 판본, 점수 기록, 스티커 잔여 여부를 먼저 문의.','https://hkmsg.blogspot.com/2026/06/pixar-summer-fest.html'),
  ('main-street-collectibles','픽사판 메달 수령 문의','stamp','픽사판 현지 매체 보도. 당일 수령처와 마감 시간을 구매할 때 확인.','https://hkmsg.blogspot.com/2026/06/pixar-summer-fest.html')]:
     k=find_id(alias)
-    if k in points:servicefeat(cat+'-'+alias,cat,ko,points[k]['name'],points[k]['coordinate'],k,link,note)
+    if k in points:
+        category = 'mission' if cat == 'stamp' else cat
+        servicefeat(cat+'-'+alias,category,ko,points[k]['name'],points[k]['coordinate'],k,link,note)
 # A January visitor video shows the four windows on a real sign; they are not current schedules.
 for key,window in [('space-traders','12–13시'),('pt','13–14시'),('archive-shop','15–16시'),('pooh-corner','16–17시')]:
     k=find_id(key)
@@ -181,6 +183,8 @@ for k,p in list(points.items()):
         del points[k]
 save('unlocated.json',provisional)
 # Persist all factual point references separately from the hand-chosen walking stops.
+from classify_lands import assign_lands
+assign_lands(points)
 save('places.geojson',coll([feat('Point',p['coordinate'],{k:v for k,v in p.items()if k!='coordinate'})for p in points.values()]))
 # Use the public walking component connected to the Main Street public plaza.
 nearest=lambda coord,allowed:min(allowed,key=lambda id:dist(nodes[id],coord))
@@ -211,8 +215,10 @@ def reach(key):return nearest_point(key)
 def walking_distance(a,b):return path_between(reach(a),reach(b))[1]
 stamp_run=shortest_order('stamp-10',stamp_ids,'main-street-collectibles',walking_distance)
 route_specs=[
- ('day-one','첫날 · 생일 배지와 컬렉터 페어','시청에서 배지를 문의한 뒤 페어에 먼저 들르고 인접한 타히티안 테라스와 정글 리버 크루즈를 연결합니다.', ['city-hall','main-street-collectibles','pavilion','tahitian-terrace','jungle-river-cruise','park-gate']),
- ('day-two','둘째 날 · 겨울왕국과 성','겨울왕국에서 식사 후 판타지랜드를 지나 성과 메인 스트리트로 돌아옵니다.',['frozen','crocus','small','castle','main-street-collectibles']),
+ ('day-one','12/18 · 컬렉터 페어와 어드벤처랜드','정문·시청·컬렉터블스·파빌리온을 거쳐 웨이파인더즈 테이블로 갑니다. 표시 거리는 라이온 킹과 정글 크루즈를 모두 거쳐 정문으로 돌아오는 경우입니다. 오후에 하나만 골라도 됩니다. 호텔과 셔틀 구간은 별도입니다.',
+  ['park-gate','city-hall','main-street-collectibles','pavilion','wayfinders-table','lion','jungle-river-cruise','park-gate']),
+ ('day-two','12/19 · 아렌델과 판타지 가든','정문에서 겨울왕국과 판타지 가든 가챠를 거쳐 스토리북 극장으로 갑니다. 오후 퍼레이드는 타운 스퀘어, 트리는 메인 스트리트, 모멘터스는 성 앞 광장을 기준으로 표시했습니다. 식사·대기·셔틀은 별도입니다.',
+  ['park-gate','frozen','crocus','fantasy-gardens','story','town-square','christmas-tree-lighting-ceremony','hub','park-gate']),
  ('west','서쪽 순환 · 어트랙션','입구에서 어드벤처랜드를 거쳐 서쪽 테마 구역으로 연결합니다.', ['city-hall','jungle-river-cruise','spring','mystic-manor','toys','frozen','crocus']),
  ('east','성·공연·투모로우랜드','성 앞을 합류 지점으로 삼아 실내 공연과 동쪽 시설을 묶었습니다.',['town-square','hub','hyperspace-mountain','iron','story','small','royal']),
  ('arrival','역에서 정문·시청','리조트역에서 산책로를 따라 개찰구까지 가고, 입장 후 시청을 찾습니다.',['mtr','park-gate','city-hall']),
@@ -225,7 +231,10 @@ route_specs=[
  ('pti','환승장·정문','호텔 셔틀 하차 뒤 파크 입구로. 정류장 내 개별 승강장은 현장 확인.', ['pti','park-gate','city-hall'])]
 rf=[];summary=[]
 for rid,title,description,stops in route_specs:
-    chosen=[find_id(k)for k in stops];chosen=[k for k in chosen if k in points];legs=[];total=0
+    chosen=[find_id(k)for k in stops]
+    if any(k not in points for k in chosen):
+        raise ValueError(f"Unknown mapped stop in {rid}: {stops}")
+    legs=[];total=0
     for k,j in zip(chosen,chosen[1:]):
         p=points[k]['coordinate'];q=points[j]['coordinate'];a=nearest(p,available);b=nearest(q,available)
         sequence,length=path_between(a,b);total+=length;distance=round(length)

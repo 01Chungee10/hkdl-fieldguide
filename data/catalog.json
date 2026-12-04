@@ -11409,8 +11409,8 @@
   {
     "id": "entertainment-character-meet-pocahontas-adventureland",
     "name": "Meet Pocahontas at Adventureland",
-    "nameKo": "메인 스트리트에서 플루토를 만나세요",
-    "nameKoStatus": "공식 표기",
+    "nameKo": "어드벤처랜드에서 포카혼타스 만나기",
+    "nameKoStatus": "공식 영문명 번역",
     "category": "entertainment",
     "categories": [
       "entertainment"
@@ -11502,7 +11502,7 @@
       }
     ],
     "photoType": "공식 디렉터리에서 사용하는 대표 이미지. 서비스 안내에는 공통 홍보 이미지 포함",
-    "ko": "메인 스트리트에서 플루토를 만나세요",
+    "ko": "어드벤처랜드에서 포카혼타스 만나기",
     "land": "어드벤처랜드",
     "type": "entertainment",
     "details": {},
@@ -17204,8 +17204,8 @@
       }
     ],
     "dateScheduleSources": {
-      "2026-12-18": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-dine/2026-12-18/",
-      "2026-12-19": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-dine/2026-12-19/"
+      "2026-12-18": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-shop/2026-12-18/",
+      "2026-12-19": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-shop/2026-12-19/"
     },
     "prices": "시즌 가판대별 가격표 확인",
     "nearestServices": [
@@ -17252,8 +17252,8 @@
     "details": {},
     "hours": "12/18·12/19 11:30–19:30 HKT · 변경 시 공식 앱 확인",
     "sourcesByDate": {
-      "2026-12-18": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-dine/2026-12-18/",
-      "2026-12-19": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-dine/2026-12-19/"
+      "2026-12-18": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-shop/2026-12-18/",
+      "2026-12-19": "https://www.hongkongdisneyland.com/finder/api/v1/explorer-service/details-entity-simple/hkdl/winter-market-shop/2026-12-19/"
     },
     "amenityNames": [],
     "price": "시즌 가판대별 가격표 확인",

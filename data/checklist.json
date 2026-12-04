@@ -98,7 +98,7 @@
       },
       {
         "item": "스탬프·완성 메달",
-        "note": "공식 16행을 실제 책과 대조. 완성본을 직원에게 보여 주고 당일 교환처·재고 확인.",
+        "note": "픽사판 공식 스탬프 16곳을 책의 도안과 대조. 구매 때 확인한 교환처에 마감 전 완성본을 제시.",
         "sourceTopic": "passport-loop"
       },
       {
@@ -136,7 +136,7 @@
   {
     "id": "stamps",
     "title": "픽사 매직 패스포트 스탬프 16곳",
-    "note": "공식 목록 순서입니다. 키오스크 7곳, 수동 9곳이며 판타지랜드 상품 카트 두 행은 공식 시설 ID가 서로 다릅니다. 실물 책의 도안과 위치를 대조하세요.",
+    "note": "현재 공식 지도에 표시된 16곳입니다. 각 기기의 그림과 책장을 맞추고 도장을 찍은 뒤 체크하세요.",
     "rows": [
       {
         "item": "Assay Office",
@@ -190,17 +190,17 @@
       },
       {
         "item": "Fantasyland Merchandise Cart",
-        "note": "판타지랜드 · 수동 · 동명 카트 ① (책 도안 대조)",
+        "note": "판타지랜드 · 수동 · 판타지 가든 쪽 카트",
         "sourceTopic": "passport-loop"
       },
       {
         "item": "Fantasyland Merchandise Cart",
-        "note": "판타지랜드 · 수동 · 동명 카트 ② (책 도안 대조)",
+        "note": "판타지랜드 · 수동 · 매드 해터 티컵 쪽 카트",
         "sourceTopic": "passport-loop"
       },
       {
         "item": "Tomorrowland Merchandise Cart",
-        "note": "투모로우랜드 · 수동",
+        "note": "투모로우랜드 · 수동 · 오비트론 인근",
         "sourceTopic": "passport-loop"
       },
       {

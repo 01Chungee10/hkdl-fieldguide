@@ -11,3 +11,95 @@
 .facility-photo{margin:18px 0;max-width:770px}.facility-photo img{width:100%;height:auto;max-height:390px;object-fit:contain;display:block;background:var(--wash);border-radius:4px}.facility-photo figcaption{font-size:12px;color:var(--muted);margin-top:4px}.facility-photo figcaption a{text-decoration:underline}
 .cost-table th:first-child{width:22%}.cost-table td,.cost-table th{vertical-align:top}
 .message-body{background:var(--wash);border-left:3px solid var(--teal);padding:13px 17px}.message-body p+p{margin-top:10px}.copy-email{margin:8px 0}
+
+/* Keep the location shortcuts within reach while reading the field guide. */
+.mast {
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  background: rgba(252,251,245,.97);
+  box-shadow: 0 3px 12px #25382c0b;
+}
+.mast nav { gap: clamp(12px, 2vw, 30px); }
+main [id] { scroll-margin-top: 5.5rem; }
+.hero-stamps { display: inline-flex; margin: .6rem 0 0 .85rem; color: #ffefc1; text-decoration: underline; text-underline-offset: .3em; font-weight: 650; }
+.map-land-links { display:flex; flex-wrap:wrap; gap:.4rem; margin:0 0 1rem; }
+.map-land-links a { display:inline-flex; align-items:center; min-height:42px; padding:.35rem .8rem; border:1px solid var(--rule); border-radius:2rem; color:var(--green); }
+.map-land-links a[aria-current] { background:var(--green); color:white; border-color:var(--green); }
+.map-shortcuts { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; font-size:.875rem; }
+.map-shortcuts a { text-decoration:underline; display:inline-flex; align-items:center; min-height:42px; }
+.catalog-photo-row { display:flex; align-items:center; gap:.85rem; padding:.6rem 0; border-bottom:1px solid var(--rule); }
+.catalog-photo-row>div { flex:1; min-width:0; }
+.catalog-photo-row img { display:block; width:80px; height:60px; object-fit:cover; border-radius:4px; }
+.catalog-photo-row .linkrow { padding:0; border:0; min-height:35px; }
+.photo-credit { display:block; font-size:.73rem; }
+.photo-credit a { text-decoration:underline; }
+.hotel-tip { padding:1rem 1.1rem; margin:.75rem 0; background:var(--wash); border-left:3px solid var(--teal); }
+.hotel-tip p { margin: .15rem 0; }
+.hotel-tip a { font-weight:650; text-decoration:underline; }
+.open-notes { padding: .8rem 1rem; background:var(--wash); }
+.open-notes ul { margin-bottom:0; }
+.scenario-card + .scenario-card, .source-section { border-top:1px solid var(--rule); margin-top:1.5rem; }
+.land-atlas + .home-grid { border-top:1px solid var(--rule); padding-top:1.5rem; }
+@media (max-width: 850px) {
+  .mast { position: static; }
+  .mast-inner { min-height:54px; }
+  .mast #desk-nav { display:none; }
+  .pdf-link { margin-left:auto; }
+  .mobile-nav {
+    position:fixed; z-index:15; bottom:calc(.5rem + env(safe-area-inset-bottom, 0px));
+    left:50%; right:auto; transform:translateX(-50%); width:min(calc(100% - 16px), 530px);
+    display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); padding:4px;
+    background:#193f38; color:#fff; border:1px solid #40675b; border-radius:16px;
+    box-shadow:0 5px 20px #17382c40;
+  }
+  .mobile-nav a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    min-height:48px; color:#f1f5ed; border-radius:11px; font-size:clamp(.7rem,2.9vw,.85rem); line-height:1.35; font-weight:600; }
+  .mobile-nav a[aria-current] { color:#263b2e; background:#f4e6b7; box-shadow:none; }
+  .mobile-nav svg { width:18px; height:18px; }
+  .sitefoot { padding-bottom:calc(85px + env(safe-area-inset-bottom, 0px)); }
+  main [id] { scroll-margin-top:1rem; }
+  html { scroll-padding-bottom:85px; }
+}
+@media (max-width: 740px) {
+  .hero-stamps { display:block; width:fit-content; font-size:.83rem; margin:.55rem 0 0; }
+  .map-land-links { gap:.35rem; }
+  .map-land-links a { font-size:.85rem; padding:.25rem .68rem; }
+}
+@media print { .mast,.mobile-nav {display:none!important} }
+
+.stop-photo { margin:.55rem 0 .2rem; max-width:420px; }
+.stop-photo img { display:block; width:100%; height:auto; max-height:180px; object-fit:cover; border-radius:4px; }
+.stop-photo figcaption { padding:.2rem 0; color:var(--muted); font-size:.75rem; line-height:1.5; }
+.stop-photo figcaption a { text-decoration:underline; }
+.day-strip { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:-1rem 0 1.35rem; border-block:1px solid var(--rule); }
+.day-strip a { padding:.65rem .9rem; display:grid; gap:.1rem; color:var(--green); }
+.day-strip a+a { border-left:1px solid var(--rule); }
+.day-strip strong { font-size:1.02rem; }
+.day-strip span { font-size:.85rem; color:var(--muted); }
+.theme-quick { display:flex; flex-wrap:wrap; gap:.45rem; margin:1rem 0; }
+.spots-intro { margin:.5rem 0 1.15rem; }
+.spot-block { margin:1.4rem 0; }
+.spot-block h2, .spots-page h2 { margin:.5rem 0 .7rem; font-family:var(--serif); }
+.spot-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.spot-item { padding:1rem; border:1px solid var(--rule); border-radius:7px; background:#fffefa; min-width:0; }
+.spot-item h3 { font-size:1.12rem; margin:0 0 .4rem; }
+.spot-item img { width:100%; height: auto; max-height:200px; aspect-ratio:16/9; object-fit:cover; display:block; border-radius:3px; }
+.spot-item figcaption,.spot-byline { display:block; margin:.35rem 0; font-size:.78rem; color:var(--muted); }
+.spot-item a { text-decoration:underline; }
+.spot-do { margin:.35rem 0; }
+.spot-refs { display:flex; flex-wrap:wrap; gap:.15rem .8rem; align-items:center; font-size:.84rem; }
+.spot-refs a { display:inline-flex; align-items:center; min-height:36px; }
+@media(max-width:700px) {
+ .day-strip { margin:-.5rem 0 1rem; }
+ .day-strip a { padding:.4rem .35rem; }
+ .day-strip strong {font-size:.92rem}
+ .day-strip span {font-size:.74rem;line-height:1.35;}
+ .spot-grid {grid-template-columns:1fr}
+}
+
+.spot-item .social-scene { display:flex; align-items:center; gap:1rem; margin:.6rem 0; padding:.6rem; background:var(--wash); border-radius:5px; }
+.social-scene>a { flex:none; width:95px; }
+.spot-item .social-scene img { height:auto; width:100%; aspect-ratio:auto; max-height:180px; object-fit:contain; }
+.social-scene figcaption { font-size:.85rem; }
+.schedule-step .scene-card { max-width:410px; }

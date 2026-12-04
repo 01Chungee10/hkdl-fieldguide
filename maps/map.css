@@ -2,6 +2,14 @@
 
 .poi-label{min-width:0}.poi-label select{width:100%}
 
-#panel summary{cursor:pointer;color:#285648;font-weight:650;min-height:24px}#panel ol{padding-left:1.4em;margin:.35em 0}#panel li{margin:.2em 0}#panel:has(details[open]){max-height:min(34vh,230px)}
+#panel ol{padding-left:1.4em;margin:.35em 0}#panel li{margin:.2em 0}#panel:has(ol){max-height:min(29vh,180px)}
 
 .toolbar label>span{white-space:nowrap}.route-control select{min-width:0}
+
+.toolbar label{min-width:0}
+@media(max-width:590px){
+ .toolbar{grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem .5rem}
+ .toolbar select{width:100%;font-size:.875rem}
+ .toolbar span,.poi-label{font-size:.75rem}
+ .route-control{min-width:0}
+}

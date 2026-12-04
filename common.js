@@ -52,9 +52,15 @@ export const topicParts=[['steps','현장에서 할 일'],['items','준비·수�
 export function sourceRows(sources){
  return array(sources).map(s=>typeof s==='string'?{url:s,title:s}:s).filter(s=>s?.url);
 }
-export function sourceLink(s){
- const meta=[s.date&&'게시 '+s.date,s.visit&&'체험 '+s.visit,s.checked&&'확인 '+s.checked,s.note].filter(Boolean).map(plain).join(' · ');
- return `<li>${anchor(s.url,s.title||new URL(url(s.url)||'https://example.org').hostname)}${meta?`<small>${h(meta)}</small>`:''}</li>`;
+export function sourceLink(s, options = {}){
+ const meta=[s.date&&'게시 '+s.date,s.visit&&'체험 '+s.visit,s.checked&&'확인 '+s.checked].filter(Boolean).map(plain).join(' · ');
+ const timed = parseSceneUrl(s.url);
+ if (timed && !options.textOnly) {
+  const card = sceneCard(s.url,s.note || sceneNotes.get(timed.key) || s.title,{sourceTitle:s.title});
+  return `<li class="scene-citation">${card}${meta?`<small>${h(meta)}</small>`:''}</li>`;
+ }
+ const description=[meta,s.note].filter(Boolean).join(' · ');
+ return `<li>${anchor(s.url,s.title||new URL(url(s.url)||'https://example.org').hostname)}${description?`<small>${h(description)}</small>`:''}</li>`;
 }
 export const detailKeys={priorityAccessNote:'우선 입장',notice:'운휴·변경 안내',accompaniment:'보호자 동반',coordinateType:'지도 위치',dateSchedules:'날짜별 운영시각',facetsKo:'공식 분류',prices:'공식 메뉴 가격',heightCm:'최소 신장',height:'최소 신장',heightNote:'신장 조건',heightRule:'신장 조건',safety:'보호자·안전',advisory:'체험 주의사항',intensity:'체험 강도',price:'가격',hours:'운영시간',duration:'소요시간',status:'운영·검증 상태',access:'입장 방식',premierAccess:'프리미어 액세스',reservation:'예약',tips:'이용 팁',location:'위치',facets:'공식 분류',verification:'검증',checked:'확인일',sources:'출처',age:'이용 연령',eligible:'이용 조건',sensory:'소음·어두움 등',companion:'보호자 동반',food:'메뉴',minHeight:'최소 신장',operatingStatus:'운영 상태',hoursNote:'운영시간',heightLabel:'신장 조건',accessibility:'접근성',description:'시설 특징',childNotes:'어린이 동반',closure:'운휴',publicNotes:'현장 메모'};
 export function facilityFacts(f){
@@ -86,18 +92,88 @@ export function videosFor(obj,videos){
   return match?[v]:[];
  });
 }
-export function videoBlock(v){
- return `<article class="video"><h4>${anchor(v.url,v.title||'영상 보기')}</h4><p class="meta">${h([v.channel,v.published&&'게시 '+v.published,'촬영 '+(v.filmed||'미확인'),v.status].filter(Boolean).join(' · '))}</p>${array(v.scenes).length?`<ul class="scene-list">${v.scenes.map(s=>`<li>${anchor(sceneUrl(v,s),[timestamp(s.seconds),s.note].filter(Boolean).join('　'))}${s.evidence?'<small>'+h(plain(s.evidence))+'</small>':''}</li>`).join('')}</ul>`:''}</article>`;
+const sceneImages = new Map();
+const sceneNotes = new Map();
+const sceneVideos = new Map();
+
+// A video cover or a neighboring frame can depict a different facility.
+function parseSceneUrl(value) {
+ const href=url(value);
+ if (!href) return null;
+ const link=new URL(href);
+ const host=link.hostname.toLowerCase();
+ const short=host==='youtu.be';
+ if(!short && !['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(host))return null;
+ const videoId=short?link.pathname.slice(1):link.searchParams.get('v') || link.pathname.match(/^\/(?:shorts|embed)\/([^/]+)/)?.[1];
+ if(!/^[\w-]{11}$/.test(videoId || ''))return null;
+ const valueTime=link.searchParams.get('t') ?? link.searchParams.get('start') ?? new URLSearchParams(link.hash.slice(1)).get('t');
+ if(!valueTime)return null;
+ const parts=/^(?:(\d+)h)?(?:(\d+)m)?(\d+s?)?$/.exec(valueTime);
+ if(!parts)return null;
+ const seconds=Number(parts[1]||0)*3600+Number(parts[2]||0)*60+parseInt(parts[3]||'0',10);
+ if(!Number.isSafeInteger(seconds) || seconds < 0)return null;
+ return {videoId,seconds,key:videoId+':'+seconds,href};
 }
+
+function indexScenes(videos,manifest) {
+ sceneImages.clear();sceneNotes.clear();sceneVideos.clear();
+ for (const v of videos) {
+  sceneVideos.set(v.id,v);
+  for(const s of array(v.scenes))sceneNotes.set(v.id+':'+s.seconds, s.note);
+ }
+ for (const shot of array(manifest)) {
+  if(!shot || !/^[\w-]{11}$/.test(shot.videoId) || !Number.isSafeInteger(shot.seconds) || shot.seconds<0)continue;
+  if(shot.file!==shot.videoId+'-'+shot.seconds+'.webp')continue;
+  sceneImages.set(shot.videoId+':'+shot.seconds,shot.file);
+ }
+}
+
+// Shared by stand-alone instructions, source notes and the video catalogue.
+export function sceneCard(value, caption, options = {}) {
+ const scene=parseSceneUrl(value);
+ if(!scene)return anchor(value,caption || '원본 영상 보기');
+ const video=sceneVideos.get(scene.videoId);
+ const note=plain(caption)||sceneNotes.get(scene.key)||'원본 영상의 해당 장면';
+ const file=sceneImages.get(scene.key);
+ const clock=timestamp(scene.seconds);
+ const credit=options.grouped?'':(video?.channel||options.sourceTitle||'YouTube');
+ const end=options.print?'영상 '+clock:clock+'부터 재생';
+ const media=file?`<a class="scene-frame" href="${h(scene.href)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="media/scenes/${h(file)}" width="320" height="180" loading="${options.print?'eager':'lazy'}" decoding="async" alt=""></a>`:'';
+ return `<figure class="scene-card${file?'':' scene-text'}">${media}
+   <figcaption><a class="scene-time" href="${h(scene.href)}" target="_blank" rel="noopener noreferrer" aria-label="${h(clock+'부터 원본 영상 재생 · '+note)}">${h(end)}</a>
+   <p>${h(note)}</p>${credit?`<small class="scene-credit">${h(credit)}</small>`:''}</figcaption></figure>`;
+}
+export function videoBlock(v, options = {}) {
+ const scenes=array(v.scenes);
+ const filtered=scenes.filter(s=>!options.excludeUrls?.has(sceneUrl(v,s)));
+ const meta=[v.channel,v.published&&'게시 '+v.published,v.filmed].filter(Boolean).join(' · ');
+ return `<article class="video scene-video"><h4>${anchor(v.url,v.title||'원본 영상')}</h4><p class="meta">${h(meta)}</p>${filtered.length?`<div class="scene-grid">${filtered.map(s=>sceneCard(sceneUrl(v,s),s.note,{grouped:true,print:options.print})).join('')}</div>`:''}</article>`;
+}
+
+async function optionalJson(path,fallback) {
+ try {const res=await fetch(path);return res.ok?await res.json():fallback;}catch{return fallback}
+}
+
+function hideUnavailableFrame(event) {
+ const img=event.target;
+ if (!img?.matches?.('.scene-frame img'))return;
+ const frame=img.closest('.scene-frame');
+ frame.closest('figure')?.classList.add('scene-text');
+ frame.remove();
+}
+
 export async function loadData(){
  const names=['catalog','topics','videos','routes','audit','qr','channels','checklist'];
- const vals=await Promise.all(names.map(async n=>{
+ const resourceData=Promise.all(names.map(async n=>{
   const r=await fetch('data/'+n+'.json');
   if(!r.ok){if(['qr','channels','checklist'].includes(n))return n==='qr'?{}:[];throw Error('데이터를 열 수 없습니다 ('+n+')')}
-  return r.json()
+  return r.json();
  }));
- const data=Object.fromEntries(names.map((n,i)=>[n,vals[i]]));
- try{const mr=await fetch('media/manifest.json');data.media=mr.ok?await mr.json():[]}catch{data.media=[]}
+ const [values,media,manifest]=await Promise.all([resourceData,optionalJson('media/manifest.json',[]),optionalJson('media/scenes/manifest.json',[])]);
+ const data=Object.fromEntries(names.map((n,i)=>[n,values[i]]));
+ data.media=media;
+ indexScenes(data.videos,manifest);
+ if(typeof document!=='undefined')document.addEventListener('error',hideUnavailableFrame,true);
  return data;
 }
 
