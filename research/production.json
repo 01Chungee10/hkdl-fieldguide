@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/",
+    "http": 200,
+    "size": 1471,
+    "sha256": "82a1991cef890c6af05eb13c0f7cceab4ca2db1b8a087849ae6dcc8616fd3893"
+  },
+  {
+    "path": "data/catalog.json",
+    "http": 200,
+    "size": 966803,
+    "sha256": "e9f2186d8efb3b2f801ae9c0c06d2a40699b015120f663f420cc83af26afc2eb"
+  },
+  {
+    "path": "maps/index.html",
+    "http": 200,
+    "size": 2499,
+    "sha256": "237e89acfda7b0fda39f385fdab8fac32d37915358bc8b0ebc472962830344d5"
+  },
+  {
+    "path": "maps/viewer.js",
+    "http": 200,
+    "size": 14541,
+    "sha256": "40e6e6012cb0a614265e2d5b24b5d9fa002c2ceba07534131a16ba5aa7802c41"
+  },
+  {
+    "path": "maps/places.geojson",
+    "http": 200,
+    "size": 279345,
+    "sha256": "61c0e36127d5fe107125f3faa090633eac052c5e47253358119a52835a5e9a8f"
+  },
+  {
+    "path": "print.html",
+    "http": 200,
+    "size": 469,
+    "sha256": "f51785c0200d671edf28de439d9ffd6344d88496a3760b05eacb0d0f77e99440"
+  },
+  {
+    "path": "pdf/full.pdf",
+    "http": 200,
+    "size": 8459080,
+    "sha256": "163bbc8e973478fe098064e2182d8a74b757472e588e5c706c04b8cfddaa2f40"
+  },
+  {
+    "path": "pdf/pocket.pdf",
+    "http": 200,
+    "size": 452263,
+    "sha256": "2660b53b2b8715eee964acfe8ad664956261f3c73d800228466d7053952de729"
+  },
+  {
+    "path": "pdf/maps.pdf",
+    "http": 200,
+    "size": 1254920,
+    "sha256": "1e1d9657750e04cc0b6f6d0693fe95eafc1f13c838dc926026ef5999528231ee"
+  },
+  {
+    "path": "pdf/check.pdf",
+    "http": 200,
+    "size": 379359,
+    "sha256": "de76e41d9e039b093a67d18528578b714c5a38063b0c3633ca47d1b4ef819fdd"
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "url": "https://01chungee10.github.io/hkdl-fieldguide/?v=4a25f4d",
+  "engine": "macOS Playwright/WebKit",
+  "widths": [
+    {
+      "w": 375,
+      "h": 812,
+      "home": {
+        "body": 375,
+        "width": 375,
+        "viewport": 375
+      },
+      "map": {
+        "body": 375,
+        "width": 375,
+        "viewport": 375
+      },
+      "innerMap": {
+        "width": 337,
+        "body": 337
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "home": {
+        "body": 390,
+        "width": 390,
+        "viewport": 390
+      },
+      "map": {
+        "body": 390,
+        "width": 390,
+        "viewport": 390
+      },
+      "innerMap": {
+        "width": 352,
+        "body": 352
+      }
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "home": {
+        "body": 430,
+        "width": 430,
+        "viewport": 430
+      },
+      "map": {
+        "body": 430,
+        "width": 430,
+        "viewport": 430
+      },
+      "innerMap": {
+        "width": 392,
+        "body": 392
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "home": {
+        "body": 768,
+        "width": 768,
+        "viewport": 768
+      },
+      "map": {
+        "body": 768,
+        "width": 768,
+        "viewport": 768
+      },
+      "innerMap": {
+        "width": 500,
+        "body": 500
+      }
+    },
+    {
+      "w": 820,
+      "h": 1180,
+      "home": {
+        "body": 820,
+        "width": 820,
+        "viewport": 820
+      },
+      "map": {
+        "body": 820,
+        "width": 820,
+        "viewport": 820
+      },
+      "innerMap": {
+        "width": 537,
+        "body": 537
+      }
+    },
+    {
+      "w": 1024,
+      "h": 1366,
+      "home": {
+        "body": 1024,
+        "width": 1024,
+        "viewport": 1024
+      },
+      "map": {
+        "body": 1024,
+        "width": 1024,
+        "viewport": 1024
+      },
+      "innerMap": {
+        "width": 655,
+        "body": 655
+      }
+    },
+    {
+      "w": 1180,
+      "h": 820,
+      "home": {
+        "body": 1180,
+        "width": 1180,
+        "viewport": 1180
+      },
+      "map": {
+        "body": 1180,
+        "width": 1180,
+        "viewport": 1180
+      },
+      "innerMap": {
+        "width": 611,
+        "body": 611
+      }
+    },
+    {
+      "w": 1366,
+      "h": 1024,
+      "home": {
+        "body": 1366,
+        "width": 1366,
+        "viewport": 1366
+      },
+      "map": {
+        "body": 1366,
+        "width": 1366,
+        "viewport": 1366
+      },
+      "innerMap": {
+        "width": 710,
+        "body": 710
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "home": {
+        "body": 1440,
+        "width": 1440,
+        "viewport": 1440
+      },
+      "map": {
+        "body": 1440,
+        "width": 1440,
+        "viewport": 1440
+      },
+      "innerMap": {
+        "width": 734,
+        "body": 734
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": "itinerary selection",
+      "result": "ok",
+      "info": {
+        "choices": 5,
+        "title": "2일차 · 겨울왕국과 야간 공연"
+      }
+    },
+    {
+      "name": "catalog search and height filter",
+      "result": "ok",
+      "info": {
+        "all": "245곳",
+        "search": "1곳",
+        "hit": "미스틱 매너",
+        "restricted": "6곳"
+      }
+    },
+    {
+      "name": "map route zoom and POI",
+      "result": "ok",
+      "info": {
+        "selected": "곰돌이 푸 코너 · 과거 교환 보드\n관련 시설 대표점 · 근사 · 2026년 1월 게시 영상 안내판",
+        "detail": "미스틱 매너"
+      }
+    },
+    {
+      "name": "scenario alternatives and budget",
+      "result": "ok",
+      "info": {
+        "alternatives": 7
+      }
+    },
+    {
+      "name": "print links and files",
+      "result": "ok",
+      "info": {
+        "pdf": 4,
+        "printTitle": "전체 여행 가이드북"
+      }
+    },
+    {
+      "name": "offline main and map after warm cache",
+      "result": "ok",
+      "info": {
+        "caches": [
+          "hkdl-guide-20261204-r1"
+        ],
+        "localDataAndMap": true
+      }
+    }
+  ],
+  "pdf": [
+    {
+      "path": "/hkdl-fieldguide/pdf/full.pdf",
+      "size": 8459080,
+      "http": 200
+    },
+    {
+      "path": "/hkdl-fieldguide/pdf/pocket.pdf",
+      "size": 452263,
+      "http": 200
+    },
+    {
+      "path": "/hkdl-fieldguide/pdf/maps.pdf",
+      "size": 1254920,
+      "http": 200
+    },
+    {
+      "path": "/hkdl-fieldguide/pdf/check.pdf",
+      "size": 379359,
+      "http": 200
+    }
+  ],
+  "errors": [],
+  "browserVersion": "27.2",
+  "http": 200
+}
