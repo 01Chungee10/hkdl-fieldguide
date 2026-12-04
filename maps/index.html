@@ -1,0 +1,14 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>홍콩 디즈니랜드 보행 지도</title><link rel="stylesheet" href="map.css"></head>
+<body><main id="app">
+<section class="toolbar" aria-label="지도 옵션"><label><span>지도</span><select id="area"><option value="park">파크</option><option value="resort">리조트</option><option value="airport">공항 이동</option></select></label>
+<label><span>표시</span><select id="layer"><option value="key">주요 지점</option><option value="land">테마 구역 8곳</option><option value="ride">어트랙션</option><option value="show">공연·퍼레이드</option><option value="character">캐릭터</option><option value="stamp">스탬프·보상</option><option value="pin">핀 판매·교환</option><option value="birthday">생일</option><option value="mission">미션·기념품</option><option value="food">식당·간식</option><option value="shop">상점</option><option value="toilet">화장실</option><option value="water">물·급수</option><option value="rest">쉼터</option><option value="service">편의·도움</option><option value="hotel">호텔·교통</option><option value="all">모든 지점</option></select></label>
+<label class="route-control"><span>도보 코스</span><select id="route"><option value="">선택 안 함</option></select></label></section>
+<section class="canvas" aria-label="확대 가능한 지도">
+<svg role="group" id="map" aria-label="시설 지도. 시설 선택 목록으로도 같은 지점을 열 수 있습니다."><g id="view"></g></svg>
+<div class="compass" aria-label="위쪽이 북쪽">N <b>↑</b></div>
+<div class="zoom"><button id="plus" aria-label="지도 확대">+</button><button id="minus" aria-label="지도 축소">−</button><button id="reset" aria-label="지도 범위 복원">⌖</button></div>
+<div class="scale" id="scale"></div>
+</section>
+<section class="readout"><label class="poi-label">지도 지점<select id="places" aria-label="지도 지점 목록"><option value="">지점 선택</option></select></label><div id="panel" aria-live="polite"></div></section>
+<footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a><a href="https://www.hongkongdisneyland.com/maps/" target="_blank" rel="noopener">공식 지도 ↗</a></footer>
+</main><script type="module" src="viewer.js"></script></body></html>

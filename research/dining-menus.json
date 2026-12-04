@@ -1,0 +1,399 @@
+[
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disneys-hollywood-hotel/the-archivist/",
+    "name": "The Archivist",
+    "summary": "마블 소품이 있는 할리우드 호텔 라운지. 저녁 식사 전 가벼운 메뉴로 들르기 좋다.",
+    "prices": "아보카도·토마토 타코 2개 HK$88, 서비스료 10% 별도.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/the-archivist.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disney-explorers-lodge/chart-room-cafe/",
+    "name": "Chart Room Cafe",
+    "summary": "익스플로러스 로지의 카페. 조식 시간에는 어린이 팬케이크, 달걀·소시지와 과일을 주문할 수 있다. 오후 쿠키 수업은 별도 예약한다.",
+    "prices": "미국식·중식 등 조식 세트 HK$178, 어린이 조식 HK$148.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/chart-room-cafe.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/clopins-festival-of-foods/",
+    "name": "Clopin's Festival of Foods",
+    "summary": "판타지랜드에서 따뜻한 국수·밥을 먹을 수 있다. 상세 페이지의 태국·베트남 음식 소개와 달리 현재 연결 메뉴판에는 우육면·생선완자 국수·볶음밥이 보인다.",
+    "prices": "성인 콤보 HK$150~160. 11세 이하 치킨·옥수수 소스 밥 HK$120.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/clopins-festival-of-foods.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/comet-cafe/",
+    "name": "Comet Cafe",
+    "summary": "투모로우랜드의 밥·면 요리. 아이는 데리야키 치킨밥을 고를 수 있다.",
+    "prices": "성인 세트 예시 HK$150~160, 어린이 세트 HK$120.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/comet-cafe.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-hotel/crystal-lotus-restaurant/",
+    "name": "Crystal Lotus",
+    "summary": "홍콩 디즈니랜드 호텔 본관의 중식당. 본관 전체 개보수 기간에 이용할 수 없다.",
+    "prices": "휴업 중",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 임시 휴업"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disney-explorers-lodge/dragon-wind/",
+    "name": "Dragon Wind",
+    "summary": "익스플로러스 로지의 캐릭터 조식. 점심·저녁 중식 메뉴와 조식 뷔페는 별도다. 12월 6일까지인 털게 특선은 이후 일정에서 제외한다.",
+    "prices": "조식 성인 HK$328부터, 3~11세 HK$228부터. 서비스료 10% 별도.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/dragon-wind.pdf",
+      "https://secure.cdn1.wdpromedia.com/media/hkdl/dining/dragon-wind-buffet-times-prices-en.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disney-explorers-lodge/dreamers-lookout/",
+    "name": "Dreamer’s Lookout",
+    "summary": "익스플로러스 로지에서 음료와 초콜릿을 판매한다. 로비에서 잠시 쉴 때는 무알코올 음료를 확인한다.",
+    "prices": "탄산음료 HK$36, 홍콩 수제맥주 메뉴 예시 HK$80.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/dreamers-lookout.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-hotel/enchanted-garden-restaurant/",
+    "name": "Enchanted Garden Restaurant",
+    "summary": "홍콩 디즈니랜드 호텔 본관의 캐릭터 뷔페는 임시 휴업. 캐릭터 뷔페는 할리우드 호텔 Ink & Plate에서 예약한다.",
+    "prices": "휴업 중",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 임시 휴업"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/explorers-club-restaurant/",
+    "name": "Explorer's Club Restaurant",
+    "summary": "미스틱 포인트의 실내 식당. 점심 일반 세트와 야간 공연 관람구역이 결합된 예약 상품의 제공 시간·가격이 다르다.",
+    "prices": "12~15시 점심 나시고렝 HK$220, 불고기 비빔밥 HK$190, 어린이 치킨 토르티야 HK$140.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/explorers-club-restaurant.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/forest-fare/",
+    "name": "Forest Fare",
+    "summary": "아렌델 숲의 간식 가판대. 월드 오브 프로즌에서 이동 없이 간식으로 쉴 수 있다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/frozen-lollipops-cart-mystic-point/",
+    "name": "Frozen Lollipops Cart at Mystic Point",
+    "summary": "미스틱 포인트의 캐릭터 아이스바·음료 카트. 인근 저택·가든 사이 짧은 휴식용.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/golden-crocus-inn/",
+    "name": "Golden Crocus Inn",
+    "summary": "아렌델 항구의 실내 식당. 식사하면서 겨울왕국 구역을 벗어나지 않아도 된다.",
+    "prices": "채소 파스타 HK$195, 치킨롤 HK$220, 해산물 라이스 HK$240, 양 정강이 HK$255. 11세 이하 허니치킨·팬케이크 HK$140.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/golden-crocus-inn.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-hotel/grand-salon/",
+    "name": "Grand Salon",
+    "summary": "본관의 애프터눈 티 살롱. 홍콩 디즈니랜드 호텔 전체 개보수 기간에 이용할 수 없다.",
+    "prices": "휴업 중",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 임시 휴업"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/popcorn-cart-grizzly-gulch/",
+    "name": "Grizzly Gulch Popcorn Cart",
+    "summary": "그리즐리 걸치의 캐러멜 팝콘 카트. 광산열차를 타는 가족을 기다리며 이용할 수 있다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/fantasyland-odv-2/",
+    "name": "Hot Dog, Corn on the Cob, Refreshing Drinks, Frozen Lollipops Cart at Fantasyland",
+    "summary": "판타지랜드에서 핫도그·옥수수·아이스바·음료를 판매한다. 식사와 간식의 경계에 있는 작은 가판대다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disneys-hollywood-hotel/ink-plate/",
+    "name": "Ink & Plate",
+    "summary": "할리우드 호텔의 캐릭터 뷔페. 평일 점심은 샌드위치 세트이며, 캐릭터 인사는 뷔페 회차에서 운영한다.",
+    "prices": "조식 성인/어린이 HK$298/208부터, 주말 점심 468/298부터, 금~일 저녁 738/468부터. 서비스료 10% 별도.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/ink-and-plate.pdf",
+      "https://secure.cdn1.wdpromedia.com/media/hkdl/dining/ink-plate-buffet-time-prices-en.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/jessies-snack-roundup/",
+    "name": "Jessie's Snack Roundup",
+    "summary": "토이 스토리 랜드에서 슬링키 피자나 랏소 와플 샌드위치를 먹는다. 선데 콘과 과일 컵도 있다.",
+    "prices": "슬링키 피자 HK$75, 랏소 와플 HK$70, 선데 HK$48, 과일 컵 HK$50.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/jessies-snack-roundup.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/karibuni-marketplace-cart-adventureland/",
+    "name": "Karibuni Grill",
+    "summary": "어드벤처랜드의 그릴 간식. 옥수수·닭다리·오징어 중 고른다.",
+    "prices": "콘립 HK$48, 닭다리 2개 HK$70, 치즈 부리토 HK$75.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/karibuni-grill.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/frozen-lollipops-cart-adventureland/",
+    "name": "Korean Squid, Turkey Leg, Refreshing Drinks, Frozen Lollipops Cart at Adventureland",
+    "summary": "어드벤처랜드의 오징어·칠면조 다리·음료·아이스바 카트. 음식은 가족이 나눠 먹기 편하다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/lucky-nugget-saloon/",
+    "name": "Lucky Nugget Saloon",
+    "summary": "그리즐리 걸치의 칩과 데일 간식점. 치킨 나초·새우튀김·추로스를 판다.",
+    "prices": "팝콘치킨 나초와 병음료 HK$70, 칩과 데일 무스 케이크 HK$65.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/lucky_nugget_saloon.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/market-house-bakery/",
+    "name": "Main Street Bakery",
+    "summary": "메인 스트리트에서 페이스트리·샌드위치·피자와 커피를 구입한다. 파크 진입이나 출구 방향에서 포장하기 좋다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/main-street-corner-cafe/",
+    "name": "Main Street Corner Cafe Hosted by Coca-Cola®",
+    "summary": "메인 스트리트의 테이블 서비스 식당. 애피타이저·메인 구성에 버거, 갈비 등 서양식 메뉴를 고른다.",
+    "prices": "메뉴판에서 당일 메인에 따른 세트 가격 확인. 서비스료 10% 별도.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/main-street-corner-cafe.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/market-house/",
+    "name": "Market House",
+    "summary": "메인 스트리트의 스타벅스. 사이즈·우유 변경 가격과 푸드 세트를 메뉴판에서 확인한다.",
+    "prices": "컵 크기·추가 재료에 따라 달라짐.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/market-house.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/midtown-delights/",
+    "name": "Midtown Delights",
+    "summary": "메인 스트리트의 소프트아이스크림 가게. 성에서 메인 스트리트로 나올 때 들르기 쉽다.",
+    "prices": "공식 시즌 메뉴판 크리스마스 말차 소프트서브 슈 HK$68. 재고 확인.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/midtown-delights.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/northern-delights-dine/",
+    "name": "Northern Delights",
+    "summary": "아렌델의 과자·디저트 가게. 인근 물 보충 시설도 공식 지도에서 찾을 수 있다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/plaza-inn/",
+    "name": "Plaza Inn",
+    "summary": "메인 스트리트의 중식 식당. 딤섬과 점심 메뉴는 제공 시간에 유의한다.",
+    "prices": "단품 돼지고기 마파두부 HK$228, 마늘 채소볶음 HK$178. 별도 서비스료 10%.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/plaza-inn.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/fantasyland-odv-1/",
+    "name": "Popcorn, Frozen Lollipops Cart at Fantasyland",
+    "summary": "판타지랜드의 팝콘·캐릭터 아이스바 카트. 놀이기구 사이에 잠시 머문다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/main-street-odv-1/",
+    "name": "Popcorn, Frozen Lollipops Cart at Main Street, U.S.A.",
+    "summary": "메인 스트리트의 팝콘·아이스바 카트. 공연으로 보행 동선이 통제되기 전에 간식을 마련한다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/tomorrowland-odv-1/",
+    "name": "Popcorn, Frozen Lollipops Cart at Tomorrowland",
+    "summary": "투모로우랜드의 팝콘·아이스바 카트. 모바일 지도에서 당일 판매·위치를 확인한다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/river-view-cafe/",
+    "name": "River View Cafe",
+    "summary": "어드벤처랜드의 강변 야외 식당. 현재 연결된 메뉴 PDF는 직원 문의 문구만 담고 있어 운영과 가격을 당일 확인한다.",
+    "prices": "현장 운영 및 가격 확인",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/river-view-cafe.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/royal-banquet-hall/",
+    "name": "Royal Banquet Hall",
+    "summary": "판타지랜드의 여러 주방에서 각자 다른 메뉴를 골라 한 테이블에 앉을 수 있다.",
+    "prices": "돼지갈비밥 콤보 HK$160, 어린이 토마토 푸실리 또는 치킨 오므라이스 HK$125.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/royal-banquet-hall.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-hotel/sea-breeze-bar/",
+    "name": "Sea Breeze Bar",
+    "summary": "본관의 수영장 바. 홍콩 디즈니랜드 호텔 개보수로 정규 동선에서 제외한다.",
+    "prices": "휴업 중",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 임시 휴업"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/small-world-ice-cream/",
+    "name": "Small World Ice Cream",
+    "summary": "판타지랜드의 이탈리안 젤라토 가게. 캐릭터 보트 용기 가격과 일반 와플 바스켓 가격이 다르다.",
+    "prices": "슬러시 HK$62, 와플 바스켓 HK$88, 보트 용기 젤라토 HK$110.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/small-world-ice-cream.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/starliner-diner/",
+    "name": "Starliner Diner",
+    "summary": "투모로우랜드의 마블 테마 버거·프라이드치킨 식당. 어린이 세트에는 미니 치킨버거와 물이 포함된다.",
+    "prices": "성인 콤보 HK$145~180, 11세 이하 미니 어벤져스 HK$120.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/starliner-diner.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/fantasyland-odv-3/",
+    "name": "Waffle, Refreshing Drinks at Fantasyland",
+    "summary": "판타지랜드에서 갓 구운 와플과 음료를 구입한다. 야외 판매는 당일 운영을 확인한다.",
+    "prices": "현장 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설 확인 · 개별 가격 미확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-hotel/walts-cafe/",
+    "name": "Walt’s Cafe",
+    "summary": "홍콩 디즈니랜드 호텔 본관의 서양식 카페. 본관 전체 개보수 기간에 이용할 수 없다.",
+    "prices": "휴업 중",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 임시 휴업"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/wayfinders-table/",
+    "name": "Wayfinders' Table",
+    "summary": "어드벤처랜드에서 모아나를 주제로 한 식사를 한다. 닭다리밥, 새우 커리, 해산물 락사 및 어린이 피자가 있다.",
+    "prices": "어린이 소시지 난 피자 세트 HK$130, 해산물 락사·커리 등은 메뉴판 확인.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/wayfinders-table.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/hong-kong-disneyland-park/winter-market-dine/",
+    "name": "Winter Market",
+    "summary": "아렌델 베이사이드 워프의 크리스마스 윈터마켓. 음식·공예 판매와 행사 체험이 같은 장소에 모인다.",
+    "prices": "시즌 가판대별 가격표 확인",
+    "menuUrls": [],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  },
+  {
+    "url": "https://www.hongkongdisneyland.com/dining/disney-explorers-lodge/world-of-color-restaurant/",
+    "name": "World of Color Restaurant",
+    "summary": "익스플로러스 로지의 테이블 서비스 식당. 인사이드 아웃 애프터눈티와 어린이 식사 메뉴를 살펴볼 수 있다.",
+    "prices": "2인 인사이드 아웃 애프터눈티 HK$488, 4인 패밀리 그릴 HK$988. 서비스료 확인.",
+    "menuUrls": [
+      "https://www.hongkongdisneyland.com/restaurant-menu/world-of-color-restaurant.pdf"
+    ],
+    "checked": "2026-12-04",
+    "status": "공식 시설·메뉴 확인"
+  }
+]

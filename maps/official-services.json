@@ -1,0 +1,1328 @@
+{
+ "guest-services/atm-banking": {
+  "name": "ATM",
+  "url": "https://www.hongkongdisneyland.com/guest-services/atm-banking/",
+  "locations": [
+   {
+    "id": "90196",
+    "name": "ATM at City Hall"
+   },
+   {
+    "id": "90198",
+    "name": "ATM at Explorer's Club Restaurant"
+   },
+   {
+    "id": "90193",
+    "name": "ATM at Guest Service Building, Main Entrance"
+   },
+   {
+    "id": "90202",
+    "name": "ATM at Disney's Hollywood Hotel"
+   },
+   {
+    "id": "118331",
+    "name": "ATM at Disney Explorers Lodge"
+   }
+  ]
+ },
+ "guest-services/audio-guides": {
+  "name": "Audio Guides",
+  "url": "https://www.hongkongdisneyland.com/guest-services/audio-guides/",
+  "locations": [
+   {
+    "id": "89513",
+    "name": "Portable Audio Guide Pick Up at City Hall"
+   }
+  ]
+ },
+ "guest-services/automated-external-defibrillators": {
+  "name": "AED/Automated External Defibrillators",
+  "url": "https://www.hongkongdisneyland.com/guest-services/automated-external-defibrillators/",
+  "locations": [
+   {
+    "id": "90170",
+    "name": "AED at Andy's Tox Box"
+   },
+   {
+    "id": "90157",
+    "name": "AED at City Hall"
+   },
+   {
+    "id": "90159",
+    "name": "AED at Clopin's Festival of Food"
+   },
+   {
+    "id": "90158",
+    "name": "AED at Disney's Storybook Theater"
+   },
+   {
+    "id": "90169",
+    "name": "AED at Explorer's Club Restaurant"
+   },
+   {
+    "id": "90171",
+    "name": "AED at Lucky Nugget Saloon"
+   },
+   {
+    "id": "90160",
+    "name": "AED at Mickey's Philharmagic"
+   },
+   {
+    "id": "90167",
+    "name": "AED at Professor Porter's Trading Post"
+   },
+   {
+    "id": "90156",
+    "name": "AED at Guest Service Building"
+   },
+   {
+    "id": "119499",
+    "name": "AED at Restrooom, Main Entrance"
+   },
+   {
+    "id": "90168",
+    "name": "AED at River View Cafe"
+   },
+   {
+    "id": "90165",
+    "name": "Space Traders, Tomorrowland AED"
+   },
+   {
+    "id": "90163",
+    "name": "AED at Starliner Diner"
+   },
+   {
+    "id": "90162",
+    "name": "AED at Star Command Suppliers"
+   },
+   {
+    "id": "2061434",
+    "name": "AED near Playhouse in the Woods"
+   },
+   {
+    "id": "2061431",
+    "name": "AED at Golden Crocus Inn"
+   },
+   {
+    "id": "90155",
+    "name": "AED at Disney's Hollywood Hotel Front Desk"
+   },
+   {
+    "id": "90172",
+    "name": "AED at Disney's Hollywood Hotel Malibu Games Arcade"
+   },
+   {
+    "id": "90174",
+    "name": "AED at Disney's Hollywood Hotel Pool"
+   },
+   {
+    "id": "175264",
+    "name": "AED at Disney Explorers Lodge Front Desk"
+   },
+   {
+    "id": "175261",
+    "name": "AED at Disney Explorers Lodge Trading Post"
+   },
+   {
+    "id": "175266",
+    "name": "AED at Disney Explorers Lodge East Wing Elevators"
+   },
+   {
+    "id": "175270",
+    "name": "AED at Disney Explorers Lodge West Wing Elevators"
+   },
+   {
+    "id": "175272",
+    "name": "AED at Disney Explorers Lodge Rain Drop Pool"
+   }
+  ]
+ },
+ "guest-services/baby-care-center": {
+  "name": "Baby Care Center",
+  "url": "https://www.hongkongdisneyland.com/guest-services/baby-care-center/",
+  "locations": [
+   {
+    "id": "90148",
+    "name": "Baby Care Center at Main Street, U.S.A."
+   },
+   {
+    "id": "85129",
+    "name": "Baby Care Center at Grizzly Gulch"
+   }
+  ]
+ },
+ "guest-services/bottle-filling-water-dispensers": {
+  "name": "Bottle-filling Water Dispenser",
+  "url": "https://www.hongkongdisneyland.com/guest-services/bottle-filling-water-dispensers/",
+  "locations": [
+   {
+    "id": "84480",
+    "name": "Bottle-filling Water Dispenser at Royal Banquet Hall"
+   },
+   {
+    "id": "84481",
+    "name": "Bottle-filling Water Dispenser at Clopin’s Festival of Foods"
+   },
+   {
+    "id": "84482",
+    "name": "Bottle-filling Water Dispenser at Disney’s Storybook Theater"
+   },
+   {
+    "id": "84483",
+    "name": "Bottle-filling Water Dispenser at Professor Porter's Trading Post"
+   },
+   {
+    "id": "84484",
+    "name": "Bottle-filling Water Dispenser at Andy’s Toy Box"
+   },
+   {
+    "id": "84485",
+    "name": "Bottle-filling Water Dispenser at Lucky Nugget Saloon"
+   },
+   {
+    "id": "84486",
+    "name": "Bottle-filling Water Dispenser at Explorer’s Club Restaurant"
+   },
+   {
+    "id": "84487",
+    "name": "Bottle-filling Water Dispenser at Main Entrance"
+   },
+   {
+    "id": "84488",
+    "name": "Bottle-filling Water Dispensers at Guest Service Building"
+   },
+   {
+    "id": "104337",
+    "name": "Bottle-filling Water Dispenser at Hyperspace Mountain"
+   },
+   {
+    "id": "202596",
+    "name": "Bottle-filling Water Dispenser at Pavilion Gifts"
+   },
+   {
+    "id": "2061279",
+    "name": "Bottle-filling Water Dispenser near Playhouse in the Woods"
+   },
+   {
+    "id": "2061282",
+    "name": "Bottle-filling Water Dispenser at Northern Delights"
+   }
+  ]
+ },
+ "guest-services/braille-guidebooks": {
+  "name": "Braille Guide Books",
+  "url": "https://www.hongkongdisneyland.com/guest-services/braille-guidebooks/",
+  "locations": [
+   {
+    "id": "90164",
+    "name": "Braille Guide Book Pick Up at City Hall"
+   }
+  ]
+ },
+ "guest-services/bus": {
+  "name": "By Bus",
+  "url": "https://www.hongkongdisneyland.com/guest-services/bus/",
+  "locations": [
+   {
+    "id": "85324",
+    "name": "Local Bus Station at Public Transportation Interchange"
+   },
+   {
+    "id": "91579",
+    "name": "Cross Border Bus Self Service Kiosk"
+   },
+   {
+    "id": "103908",
+    "name": "Huanggang Bus Station at Public Transport Interchange"
+   }
+  ]
+ },
+ "guest-services/car": {
+  "name": "By Car",
+  "url": "https://www.hongkongdisneyland.com/guest-services/car/",
+  "locations": [
+   {
+    "id": "84260",
+    "name": "Hong Kong Disneyland Park Car Park"
+   },
+   {
+    "id": "84262",
+    "name": "Disney's Hollywood Hotel Car Park"
+   }
+  ]
+ },
+ "guest-services/city-hall": {
+  "name": "City Hall",
+  "url": "https://www.hongkongdisneyland.com/guest-services/city-hall/",
+  "locations": [
+   {
+    "id": "86672",
+    "name": "City Hall, Main Street, U.S.A"
+   }
+  ]
+ },
+ "guest-services/credit-debit-card": {
+  "name": "Credit Cards/Debit Cards",
+  "url": "https://www.hongkongdisneyland.com/guest-services/credit-debit-card/",
+  "locations": [
+   {
+    "id": "90196",
+    "name": "ATM at City Hall"
+   },
+   {
+    "id": "90198",
+    "name": "ATM at Explorer's Club Restaurant"
+   },
+   {
+    "id": "90193",
+    "name": "ATM at Guest Service Building, Main Entrance"
+   },
+   {
+    "id": "118331",
+    "name": "ATM at Disney Explorers Lodge"
+   },
+   {
+    "id": "90202",
+    "name": "ATM at Disney's Hollywood Hotel"
+   }
+  ]
+ },
+ "guest-services/cross-border-bus": {
+  "name": "By Cross Border Bus",
+  "url": "https://www.hongkongdisneyland.com/guest-services/cross-border-bus/",
+  "locations": [
+   {
+    "id": "91579",
+    "name": "Cross Border Bus Self Service Kiosk"
+   },
+   {
+    "id": "2117017",
+    "name": "Cross Border Bus Station"
+   },
+   {
+    "id": "103908",
+    "name": "Huanggang Bus Station at Public Transport Interchange"
+   }
+  ]
+ },
+ "guest-services/dietary-requests": {
+  "name": "Services for Guests with Dietary Requests",
+  "url": "https://www.hongkongdisneyland.com/guest-services/dietary-requests/",
+  "locations": [
+   {
+    "id": "83813",
+    "name": "Main Street Corner Cafe hosted by Coca Cola®, Main Street, U.S.A."
+   },
+   {
+    "id": "83815",
+    "name": "Tahitian Terrace, Adventureland"
+   },
+   {
+    "id": "83817",
+    "name": "Explorer's Club Restaurant, Mystic Point"
+   },
+   {
+    "id": "118324",
+    "name": "Room Service, Disney Explorers Lodge"
+   },
+   {
+    "id": "83822",
+    "name": "Studio Lounge, Disney's Hollywood Hotel"
+   },
+   {
+    "id": "83826",
+    "name": "Chef Mickey, Disney's Hollywood Hotel"
+   },
+   {
+    "id": "83832",
+    "name": "Room Service, Hong Kong Disneyland Hotel"
+   },
+   {
+    "id": "83819",
+    "name": "Walt's Café, Hong Kong Disneyland Hotel"
+   }
+  ]
+ },
+ "guest-services/disney-medallion-machine": {
+  "name": "Disney Medallion Machine",
+  "url": "https://www.hongkongdisneyland.com/guest-services/disney-medallion-machine/",
+  "locations": [
+   {
+    "id": "2303173",
+    "name": "Disney Medallion Machine near City Hall"
+   },
+   {
+    "id": "2303174",
+    "name": "Disney Medallion Machine near Emporium"
+   },
+   {
+    "id": "2369617",
+    "name": "Disney Medallion Machine near Playhouse in the Woods"
+   },
+   {
+    "id": "2371135",
+    "name": "Disney Medallion Machine near Pavilion Gifts"
+   },
+   {
+    "id": "85327",
+    "name": "Disney Medallion Machine near Pooh Corner"
+   },
+   {
+    "id": "85321",
+    "name": "Disney Medallion Machine across from Andy's Toy Box"
+   },
+   {
+    "id": "2722008",
+    "name": "Disney Medallion Machine near Ink & Plate"
+   },
+   {
+    "id": "2722009",
+    "name": "Disney Medallion Machine near The Trading Post"
+   }
+  ]
+ },
+ "guest-services/express-rail-link": {
+  "name": "By Express Rail Link",
+  "url": "https://www.hongkongdisneyland.com/guest-services/express-rail-link/",
+  "locations": [
+   {
+    "id": "85036",
+    "name": "MTR Disneyland Resort Station"
+   }
+  ]
+ },
+ "guest-services/first-aid": {
+  "name": "First Aid",
+  "url": "https://www.hongkongdisneyland.com/guest-services/first-aid/",
+  "locations": [
+   {
+    "id": "84165",
+    "name": "First Aid Location at Main Street, U.S.A."
+   },
+   {
+    "id": "84152",
+    "name": "First Aid Location at Grizzly Gulch"
+   }
+  ]
+ },
+ "guest-services/from-airport": {
+  "name": "From Airport",
+  "url": "https://www.hongkongdisneyland.com/guest-services/from-airport/",
+  "locations": [
+   {
+    "id": "84143",
+    "name": "Hong Kong Disneyland Park"
+   }
+  ]
+ },
+ "guest-services/good-neighbor-hotel-shuttles": {
+  "name": "Nearby Hotel & Attraction Shuttles",
+  "url": "https://www.hongkongdisneyland.com/guest-services/good-neighbor-hotel-shuttles/",
+  "locations": [
+   {
+    "id": "2105652",
+    "name": "Nearby Hotel & Attraction Shuttles"
+   }
+  ]
+ },
+ "guest-services/guest-relations": {
+  "name": "Guest Relations",
+  "url": "https://www.hongkongdisneyland.com/guest-services/guest-relations/",
+  "locations": [
+   {
+    "id": "84792",
+    "name": "Guest Relations, Main Entrance"
+   },
+   {
+    "id": "84790",
+    "name": "Guest Relations at City Hall"
+   }
+  ]
+ },
+ "guest-services/guests-with-disabilities": {
+  "name": "Services for Guests with Disabilities",
+  "url": "https://www.hongkongdisneyland.com/guest-services/guests-with-disabilities/",
+  "locations": [
+   {
+    "id": "86672",
+    "name": "City Hall, Main Street, U.S.A"
+   },
+   {
+    "id": "84618",
+    "name": "Disney's Hollywood Hotel"
+   },
+   {
+    "id": "116564",
+    "name": "Disney Explorers Lodge"
+   }
+  ]
+ },
+ "guest-services/inductive-loops": {
+  "name": "Inductive Loops",
+  "url": "https://www.hongkongdisneyland.com/guest-services/inductive-loops/",
+  "locations": [
+   {
+    "id": "84856",
+    "name": "Inductive Loops at Public Transport Interchange"
+   },
+   {
+    "id": "228040",
+    "name": "Inductive Loops at Ticket Booths"
+   },
+   {
+    "id": "84851",
+    "name": "Inductive Loops at Guests Relations, Main Entrance"
+   },
+   {
+    "id": "2069057",
+    "name": "Inductive Loops at Animation Academy"
+   },
+   {
+    "id": "84863",
+    "name": "Inductive Loops at Mickey and the Wondrous Book"
+   },
+   {
+    "id": "84872",
+    "name": "Inductive Loops at Festival of the Lion King"
+   },
+   {
+    "id": "84875",
+    "name": "Inductive Loops at Mickey's PhilharMagic"
+   }
+  ]
+ },
+ "guest-services/lost-found": {
+  "name": "Lost and Found",
+  "url": "https://www.hongkongdisneyland.com/guest-services/lost-found/",
+  "locations": [
+   {
+    "id": "85372",
+    "name": "Lost and Found at City Hall"
+   },
+   {
+    "id": "85389",
+    "name": "Lost and Found at Disney's Hollywood Hotel Lobby Concierge"
+   },
+   {
+    "id": "118319",
+    "name": "Lost and Found at Disney Explorers Lodge Lobby Concierge"
+   }
+  ]
+ },
+ "guest-services/luggage-valet-and-storage-lockers": {
+  "name": "Luggage Valet Service and Storage Lockers",
+  "url": "https://www.hongkongdisneyland.com/guest-services/luggage-valet-and-storage-lockers/",
+  "locations": [
+   {
+    "id": "85060",
+    "name": "Locker Rentals at Main Street, U.S.A."
+   },
+   {
+    "id": "85204",
+    "name": "Luggage Valet on Park Promenade"
+   }
+  ]
+ },
+ "guest-services/magic-access-service-station": {
+  "name": "Magic Access Service Station",
+  "url": "https://www.hongkongdisneyland.com/guest-services/magic-access-service-station/",
+  "locations": [
+   {
+    "id": "2556388",
+    "name": "Magic Access Service Station"
+   }
+  ]
+ },
+ "guest-services/magic-passport": {
+  "name": "Magic Passport",
+  "url": "https://www.hongkongdisneyland.com/guest-services/magic-passport/",
+  "locations": [
+   {
+    "id": "2422395",
+    "name": "Magic Passport Kiosk at Assay Office"
+   },
+   {
+    "id": "2422396",
+    "name": "Magic Passport Kiosk at \"it's a small world\""
+   },
+   {
+    "id": "2422392",
+    "name": "Magic Passport Kiosk at Professor Porter’s Trading Post"
+   },
+   {
+    "id": "2422391",
+    "name": "Magic Passport Kiosk at The Archive Shop"
+   },
+   {
+    "id": "2422393",
+    "name": "Magic Passport Kiosk at The Curiosity Shop"
+   },
+   {
+    "id": "2422394",
+    "name": "Magic Passport Kiosk at The Expo Shop"
+   },
+   {
+    "id": "2664621",
+    "name": "Magic Passport Kiosk at the train bridge at Grizzly Gulch"
+   },
+   {
+    "id": "2423503",
+    "name": "Magic Passport Manual Stamping Machine at Andy’s Engine"
+   },
+   {
+    "id": "2423497",
+    "name": "Magic Passport Manual Stamping Machine at Castle View Gifts"
+   },
+   {
+    "id": "2423498",
+    "name": "Magic Passport Manual Stamping Machine at Center Street Boutique"
+   },
+   {
+    "id": "2423499",
+    "name": "Magic Passport Manual Stamping Machine at Fantasyland Merchandise Cart"
+   },
+   {
+    "id": "2423500",
+    "name": "Magic Passport Manual Stamping Machine at Fantasyland Merchandise Cart"
+   },
+   {
+    "id": "2423496",
+    "name": "Magic Passport Manual Stamping Machine at Tomorrowland Merchandise Cart"
+   },
+   {
+    "id": "2423501",
+    "name": "Magic Passport Manual Stamping Machine at Travelling Traders"
+   },
+   {
+    "id": "2423502",
+    "name": "Magic Passport Manual Stamping Machine at Tropical Traders"
+   },
+   {
+    "id": "2664622",
+    "name": "Magic Passport Manual Stamping Machine at Andy’s Toy Box"
+   }
+  ]
+ },
+ "guest-services/magical-coin-press": {
+  "name": "Magical Coin Press Machine",
+  "url": "https://www.hongkongdisneyland.com/guest-services/magical-coin-press/",
+  "locations": [
+   {
+    "id": "85321",
+    "name": "Magical Coin Press Machine across from Andy's Toy Box"
+   },
+   {
+    "id": "85293",
+    "name": "Magical Coin Press Machine near City Hall"
+   },
+   {
+    "id": "85303",
+    "name": "Magical Coin Press Machine near Emporium"
+   },
+   {
+    "id": "85312",
+    "name": "Magical Coin Press Machine near Lucky Nugget Saloon"
+   },
+   {
+    "id": "85325",
+    "name": "Magical Coin Press Machine near Royal Banquet Hall"
+   },
+   {
+    "id": "85316",
+    "name": "Magical Coin Press Machine near The Archive Shop"
+   },
+   {
+    "id": "85327",
+    "name": "Magical Coin Press Machine next to Pooh Corner"
+   },
+   {
+    "id": "85310",
+    "name": "Magical Coin Press Machine next to Professor Porter's Trading Post"
+   },
+   {
+    "id": "2303220",
+    "name": "Magical Coin Press Machine next to Pavilion Gifts"
+   },
+   {
+    "id": "85330",
+    "name": "Magical Coin Press Machine next to Space Traders"
+   },
+   {
+    "id": "174768",
+    "name": "Magical Coin Press Machine at Main Street Cinema: My Journeys with Duffy"
+   },
+   {
+    "id": "174770",
+    "name": "Magical Coin Press at Iron Man Experience"
+   },
+   {
+    "id": "2063145",
+    "name": "Magical Coin Press Machine near Playhouse in the Woods"
+   },
+   {
+    "id": "174766",
+    "name": "Magical Coin Press Machine at The Trading Post, Disney Explorers Lodge"
+   },
+   {
+    "id": "85337",
+    "name": "Magical Coin Press Machine at Celebrity Gifts, Disney's Hollywood Hotel"
+   }
+  ]
+ },
+ "guest-services/mtr-disneyland-resort-line": {
+  "name": "By MTR",
+  "url": "https://www.hongkongdisneyland.com/guest-services/mtr-disneyland-resort-line/",
+  "locations": [
+   {
+    "id": "85036",
+    "name": "MTR Disneyland Resort Station"
+   }
+  ]
+ },
+ "guest-services/package-express": {
+  "name": "Package Express",
+  "url": "https://www.hongkongdisneyland.com/guest-services/package-express/",
+  "locations": [
+   {
+    "id": "85231",
+    "name": "Package Express Pick Up near Guest Services Building, Main Entrance"
+   },
+   {
+    "id": "85233",
+    "name": "Package Express Pick Up at Disney's Hollywood Hotel Bell Desk"
+   },
+   {
+    "id": "182339",
+    "name": "Package Express Pick Up at Disney Explorers Lodge Bell Desk"
+   }
+  ]
+ },
+ "guest-services/parking": {
+  "name": "Parking",
+  "url": "https://www.hongkongdisneyland.com/guest-services/parking/",
+  "locations": [
+   {
+    "id": "85264",
+    "name": "Hong Kong Disneyland Park Car Park"
+   },
+   {
+    "id": "85277",
+    "name": "Disney's Hollywood Hotel Car Park"
+   },
+   {
+    "id": "118322",
+    "name": "Disney Explorers Lodge Car Park"
+   }
+  ]
+ },
+ "guest-services/photopass-picture-spot": {
+  "name": "PhotoPass Picture Spots",
+  "url": "https://www.hongkongdisneyland.com/guest-services/photopass-picture-spot/",
+  "locations": [
+   {
+    "id": "85455",
+    "name": "Picture Spot at Main Entrance"
+   },
+   {
+    "id": "2412106",
+    "name": "Picture Spot at Town Square"
+   },
+   {
+    "id": "2412107",
+    "name": "Picture Spot at Duffy and Friends Play House"
+   },
+   {
+    "id": "2335526",
+    "name": "Picture Spot at Castle of Magical Dreams"
+   },
+   {
+    "id": "2684330",
+    "name": "Picture Spot at Tomorrowland Station"
+   },
+   {
+    "id": "2412110",
+    "name": "Attraction Photo at The Many Adventures of Winnie the Pooh"
+   },
+   {
+    "id": "2412117",
+    "name": "Picture Spot at Iron Man Tech Showcase"
+   },
+   {
+    "id": "2412114",
+    "name": "Attraction Photo at Hyperspace Mountain"
+   },
+   {
+    "id": "2335525",
+    "name": "Picture Spot at World of Frozen"
+   },
+   {
+    "id": "2413003",
+    "name": "Attraction Photo at Frozen Ever After"
+   }
+  ]
+ },
+ "guest-services/power-bank-rental": {
+  "name": "Power Bank Rental",
+  "url": "https://www.hongkongdisneyland.com/guest-services/power-bank-rental/",
+  "locations": [
+   {
+    "id": "1958339",
+    "name": "Power Bank Rental at Main Entrance"
+   },
+   {
+    "id": "1958338",
+    "name": "Power Bank Rental at Locker Room"
+   },
+   {
+    "id": "1958340",
+    "name": "Power Bank Rental at City Hall"
+   },
+   {
+    "id": "2020873",
+    "name": "Power Bank Rental at Starliner Diner"
+   },
+   {
+    "id": "2020870",
+    "name": "Power Bank Rental at Royal Banquet Hall"
+   },
+   {
+    "id": "2020871",
+    "name": "Power Bank Rental at \"It's A Small World\""
+   },
+   {
+    "id": "2020869",
+    "name": "Power Bank Rental at Archive Shop"
+   },
+   {
+    "id": "2417074",
+    "name": "Power Bank Rental near Lucky Nugget Saloon"
+   }
+  ]
+ },
+ "guest-services/priority-seating": {
+  "name": "Priority Seating",
+  "url": "https://www.hongkongdisneyland.com/guest-services/priority-seating/",
+  "locations": [
+   {
+    "id": "118378",
+    "name": "World of Color Restaurant"
+   },
+   {
+    "id": "118381",
+    "name": "Dragon Wind"
+   },
+   {
+    "id": "118383",
+    "name": "Chart Room Cafe"
+   }
+  ]
+ },
+ "guest-services/relaxed-performance": {
+  "name": "Relaxed Performance",
+  "url": "https://www.hongkongdisneyland.com/guest-services/relaxed-performance/",
+  "locations": [
+   {
+    "id": "2614526",
+    "name": "Designated Viewing Area for Relaxed Performance of “Momentous” Nighttime Spectacular"
+   }
+  ]
+ },
+ "guest-services/resort-shuttles-getting-around-hong-kong-disneyland": {
+  "name": "Resort Hotel Shuttles",
+  "url": "https://www.hongkongdisneyland.com/guest-services/resort-shuttles-getting-around-hong-kong-disneyland/",
+  "locations": [
+   {
+    "id": "85338",
+    "name": "Resort Shuttle Station - From Park to Hotels"
+   },
+   {
+    "id": "103926",
+    "name": "Resort Shuttle Station - From Disney's Hollywood Hotel to Park"
+   },
+   {
+    "id": "118311",
+    "name": "Resort Shuttle Station - From Disney Explorers Lodge to Park"
+   }
+  ]
+ },
+ "guest-services/rider-switch": {
+  "name": "Rider Switch",
+  "url": "https://www.hongkongdisneyland.com/guest-services/rider-switch/",
+  "locations": [
+   {
+    "id": "110360",
+    "name": "Rider Switch at Toy Soldier Parachute Drop"
+   },
+   {
+    "id": "110358",
+    "name": "Rider Switch at Hyperspace Mountain"
+   },
+   {
+    "id": "110356",
+    "name": "Rider Switch at RC Racer"
+   },
+   {
+    "id": "110354",
+    "name": "Rider Switch at Big Grizzly Mountain Runaway Cars"
+   }
+  ]
+ },
+ "guest-services/service-animals": {
+  "name": "Guide Dogs and Service Dogs",
+  "url": "https://www.hongkongdisneyland.com/guest-services/service-animals/",
+  "locations": [
+   {
+    "id": "1906865",
+    "name": "Service Dogs Permitted at Hong Kong Disneyland Railroad"
+   },
+   {
+    "id": "1906866",
+    "name": "Service Dogs Permitted at Animation Academy"
+   },
+   {
+    "id": "85373",
+    "name": "Service Dogs Permitted at 'it's a small world'"
+   },
+   {
+    "id": "1906868",
+    "name": "Service Dogs Permitted at Disney’s Storybook Theater"
+   },
+   {
+    "id": "1906867",
+    "name": "Service Dogs Permitted at Fantasy Garden"
+   },
+   {
+    "id": "85329",
+    "name": "Service Dogs Permitted at Cinderella Carousel"
+   },
+   {
+    "id": "85387",
+    "name": "Service Dogs Permitted at The Many Adventures of Winnie the Pooh"
+   },
+   {
+    "id": "1906869",
+    "name": "Service Dogs Permitted at Fairy Tale Forest"
+   },
+   {
+    "id": "1906870",
+    "name": "Service Dogs Permitted at Mickey’s Philharmagic"
+   },
+   {
+    "id": "85406",
+    "name": "Service Dogs Permitted at Orbitron"
+   },
+   {
+    "id": "1906863",
+    "name": "Service Dogs Permitted at Ant-Man and The Wasp: Nano Battle!"
+   },
+   {
+    "id": "85361",
+    "name": "Service Dogs Permitted at Mad Hatter Tea Cups"
+   },
+   {
+    "id": "85435",
+    "name": "Service Dogs Permitted at Jungle River Cruise"
+   },
+   {
+    "id": "85352",
+    "name": "Service Dogs Permitted at Dumbo the Flying Elephant"
+   },
+   {
+    "id": "1906871",
+    "name": "Service Dogs Permitted at Jungle Junction"
+   },
+   {
+    "id": "90835",
+    "name": "Service Dogs Permitted at Theater in the Wild"
+   },
+   {
+    "id": "85422",
+    "name": "Service Dogs Permitted at Rafts to Tarzan's Treehouse"
+   },
+   {
+    "id": "1906864",
+    "name": "Service Dogs Permitted at Mystic Manor"
+   },
+   {
+    "id": "2377716",
+    "name": "Service Dogs Permitted at Frozen Ever After"
+   },
+   {
+    "id": "2739722",
+    "name": "Service Dogs Permitted at Royal Banquet Hall"
+   },
+   {
+    "id": "2739721",
+    "name": "Service Dogs Permitted at World of Color Restaurant"
+   },
+   {
+    "id": "2739720",
+    "name": "Service Dogs Permitted at Dragon Wind"
+   },
+   {
+    "id": "2739719",
+    "name": "Service Dogs Permitted at Chart Room Cafe"
+   },
+   {
+    "id": "2739718",
+    "name": "Service Dogs Permitted at Ink & Plate"
+   },
+   {
+    "id": "2739717",
+    "name": "Service Dogs Permitted at The Archivist"
+   }
+  ]
+ },
+ "guest-services/sign-language": {
+  "name": "Sign Language And Theatrical Interpretation",
+  "url": "https://www.hongkongdisneyland.com/guest-services/sign-language/",
+  "locations": [
+   {
+    "id": "101891",
+    "name": "Sign Language Interpretation Service at Festival of the Lion King"
+   },
+   {
+    "id": "101893",
+    "name": "Sign Language Interpretation Service at Jungle River Cruise"
+   },
+   {
+    "id": "140440",
+    "name": "Sign Language Interpretation Service at Mickey and the Wondrous Book"
+   },
+   {
+    "id": "1824837",
+    "name": "Theatrical Interpretation Service at Mickey and the Wondrous Book"
+   }
+  ]
+ },
+ "guest-services/stroller-parking": {
+  "name": "Stroller Parking",
+  "url": "https://www.hongkongdisneyland.com/guest-services/stroller-parking/",
+  "locations": [
+   {
+    "id": "87467",
+    "name": "Stroller parking at Orbitron"
+   },
+   {
+    "id": "87389",
+    "name": "Stroller parking at Cinderella Carousel"
+   },
+   {
+    "id": "87287",
+    "name": "Stroller parking at City Hall"
+   },
+   {
+    "id": "87419",
+    "name": "Stroller parking at Disney's Storybook Theater"
+   },
+   {
+    "id": "87397",
+    "name": "Stroller parking at Dumbo the Flying Elephant"
+   },
+   {
+    "id": "87428",
+    "name": "Stroller parking at 'it's a small world'"
+   },
+   {
+    "id": "87310",
+    "name": "Stroller parking at Lucky Nugget Saloon"
+   },
+   {
+    "id": "87423",
+    "name": "Stroller parking at Mad Hatter Tea Cups"
+   },
+   {
+    "id": "87411",
+    "name": "Stroller parking at The Many Adventures of Winnie the Pooh"
+   },
+   {
+    "id": "87384",
+    "name": "Stroller parking at Mickey's Philharmagic"
+   },
+   {
+    "id": "87315",
+    "name": "Stroller parking at Mystic Manor"
+   },
+   {
+    "id": "87431",
+    "name": "Stroller parking near Expo Shop"
+   },
+   {
+    "id": "87261",
+    "name": "Stroller parking at Hong Kong Disneyland Railroad Main Street Station 1"
+   },
+   {
+    "id": "87280",
+    "name": "Stroller parking at Hong Kong Disneyland Railroad Main Street Station 2"
+   },
+   {
+    "id": "87407",
+    "name": "Stroller parking at Hong Kong Disneyland Railroad Fantasyland Station"
+   },
+   {
+    "id": "87374",
+    "name": "Stroller parking at RC Racer"
+   },
+   {
+    "id": "87298",
+    "name": "Stroller parking at River View Cafe"
+   },
+   {
+    "id": "87326",
+    "name": "Stroller parking at Slinky Dog Spin"
+   },
+   {
+    "id": "87455",
+    "name": "Stroller parking at Hyperspace Mountain"
+   },
+   {
+    "id": "87290",
+    "name": "Stroller parking at Theater in the Wild 1"
+   },
+   {
+    "id": "87294",
+    "name": "Stroller parking at Theater in the Wild 2"
+   },
+   {
+    "id": "87322",
+    "name": "Stroller parking at Toy Soldier Parachute Drop"
+   }
+  ]
+ },
+ "guest-services/stroller-rental": {
+  "name": "Stroller Rental",
+  "url": "https://www.hongkongdisneyland.com/guest-services/stroller-rental/",
+  "locations": [
+   {
+    "id": "101593",
+    "name": "Stroller rental at City Hall"
+   }
+  ]
+ },
+ "guest-services/tactile-maps": {
+  "name": "Tactile Maps",
+  "url": "https://www.hongkongdisneyland.com/guest-services/tactile-maps/",
+  "locations": [
+   {
+    "id": "101954",
+    "name": "Tactile Map at Public Transport Interchange"
+   },
+   {
+    "id": "101955",
+    "name": "Tactile Map at Disneyland Resort Station"
+   },
+   {
+    "id": "101959",
+    "name": "Tactile Map at Main Entrance"
+   },
+   {
+    "id": "101961",
+    "name": "Tactile Map near Tip Board"
+   },
+   {
+    "id": "101957",
+    "name": "Tactile Map at Disneyland Resort Pier"
+   }
+  ]
+ },
+ "guest-services/taxi": {
+  "name": "By Taxi",
+  "url": "https://www.hongkongdisneyland.com/guest-services/taxi/",
+  "locations": [
+   {
+    "id": "85276",
+    "name": "Taxi Station at Public Transport Interchange"
+   },
+   {
+    "id": "112984",
+    "name": "Taxi Service at Disney's Hollywood Hotel"
+   }
+  ]
+ },
+ "guest-services/telephones": {
+  "name": "Telephones",
+  "url": "https://www.hongkongdisneyland.com/guest-services/telephones/",
+  "locations": [
+   {
+    "id": "85385",
+    "name": "Telephone near Explorer's Club Restaurant"
+   },
+   {
+    "id": "85320",
+    "name": "Telephone at Guest Service Building, Main Entrance"
+   },
+   {
+    "id": "85407",
+    "name": "Telephone near Mad Hatter Tea Cups"
+   },
+   {
+    "id": "85398",
+    "name": "Telephone near Market House Bakery"
+   },
+   {
+    "id": "85392",
+    "name": "Telephone near Professor Porter's Trading Post"
+   },
+   {
+    "id": "85366",
+    "name": "Telephone near Slinky Dog Spin"
+   },
+   {
+    "id": "85434",
+    "name": "Telephone near Space Traders"
+   }
+  ]
+ },
+ "guest-services/ticket-collection-locations": {
+  "name": "Online Ticket Collection Locations",
+  "url": "https://www.hongkongdisneyland.com/guest-services/ticket-collection-locations/",
+  "locations": [
+   {
+    "id": "101141",
+    "name": "Main Entrance Turnstile"
+   },
+   {
+    "id": "101144",
+    "name": "Ticket Booth"
+   },
+   {
+    "id": "101147",
+    "name": "Guest Relations Window"
+   }
+  ]
+ },
+ "guest-services/tipboard": {
+  "name": "Tip Board (Park Information)",
+  "url": "https://www.hongkongdisneyland.com/guest-services/tipboard/",
+  "locations": [
+   {
+    "id": "85085",
+    "name": "Find Tipboard (Park Information Board)"
+   }
+  ]
+ },
+ "guest-services/toilets": {
+  "name": "Restrooms",
+  "url": "https://www.hongkongdisneyland.com/guest-services/toilets/",
+  "locations": [
+   {
+    "id": "85093",
+    "name": "Restroom at City Hall, Main Street, U.S.A."
+   },
+   {
+    "id": "85102",
+    "name": "Restroom and Companion Restroom at Storybook Theater"
+   },
+   {
+    "id": "85080",
+    "name": "Restroom at Guest Relations Building"
+   },
+   {
+    "id": "85096",
+    "name": "Restroom near Starliner Diner"
+   },
+   {
+    "id": "1798691",
+    "name": "Restroom and Companion Restroom near Pavilion Gifts"
+   },
+   {
+    "id": "85099",
+    "name": "Restroom near Space Traders"
+   },
+   {
+    "id": "85111",
+    "name": "Restroom and Companion Restroom near Andy’s Toy Box"
+   },
+   {
+    "id": "85105",
+    "name": "Restroom near Clopin's Festival of Food"
+   },
+   {
+    "id": "85128",
+    "name": "Restroom and Companion Restroom near Explorer’s Club"
+   },
+   {
+    "id": "85129",
+    "name": "Restroom and Companion Restroom at Lucky Nugget Saloon"
+   },
+   {
+    "id": "85109",
+    "name": "Restroom near Professor Porter's Trading Post"
+   },
+   {
+    "id": "85107",
+    "name": "Restroom and Companion Restroom near Royal Banquet Hall"
+   },
+   {
+    "id": "85091",
+    "name": "Restroom and Companion Restroom near Main Entrance"
+   },
+   {
+    "id": "2061236",
+    "name": "Restroom and Companion Restroom near Playhouse in the Woods"
+   },
+   {
+    "id": "2061249",
+    "name": "Restroom and Companion Restroom at Golden Crocus Inn"
+   },
+   {
+    "id": "2099885",
+    "name": "Companion Restroom near Tarzan's Treehouse"
+   },
+   {
+    "id": "85122",
+    "name": "Restroom on 1st Floor, near Front Desk, Disney's Hollywood Hotel"
+   },
+   {
+    "id": "85121",
+    "name": "Restroom on 1st Floor, near Hollywood & Dine, Hong Kong Disneyland Hotel"
+   }
+  ]
+ },
+ "guest-services/visiting-hong-kong": {
+  "name": "Visiting Hong Kong",
+  "url": "https://www.hongkongdisneyland.com/guest-services/visiting-hong-kong/",
+  "locations": [
+   {
+    "id": "83299",
+    "name": "Hong Kong Disneyland Park"
+   },
+   {
+    "id": "84618",
+    "name": "Disney's Hollywood Hotel"
+   },
+   {
+    "id": "116564",
+    "name": "Disney Explorers Lodge"
+   }
+  ]
+ },
+ "guest-services/wheelchair-rentals": {
+  "name": "Wheelchair Rentals",
+  "url": "https://www.hongkongdisneyland.com/guest-services/wheelchair-rentals/",
+  "locations": [
+   {
+    "id": "101913",
+    "name": "Wheelchair Rental at City Hall"
+   },
+   {
+    "id": "118339",
+    "name": "Wheelchair Rental at Disney Explorers Lodge Front Desk"
+   },
+   {
+    "id": "85223",
+    "name": "Wheelchair Rental at Disney's Hollywood Hotel Front Desk"
+   }
+  ]
+ },
+ "guest-services/written-aids": {
+  "name": "Written Aids",
+  "url": "https://www.hongkongdisneyland.com/guest-services/written-aids/",
+  "locations": [
+   {
+    "id": "88927",
+    "name": "Written Aids at City Hall"
+   }
+  ]
+ }
+}

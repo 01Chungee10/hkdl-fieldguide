@@ -1,0 +1,108 @@
+{
+  "checked": "2026-12-04",
+  "directories": [
+    {
+      "category": "attractions",
+      "label": "어트랙션",
+      "url": "https://www.hongkongdisneyland.com/attractions/",
+      "officialCount": 45,
+      "listedText": "45 things to do",
+      "captured": 45,
+      "koListed": 45,
+      "uniquePrimaryCount": 45
+    },
+    {
+      "category": "entertainment",
+      "label": "공연·캐릭터",
+      "url": "https://www.hongkongdisneyland.com/entertainment/",
+      "officialCount": 70,
+      "listedText": "70 results",
+      "captured": 70,
+      "koListed": 70,
+      "uniquePrimaryCount": 62
+    },
+    {
+      "category": "shops",
+      "label": "쇼핑",
+      "url": "https://www.hongkongdisneyland.com/shops/",
+      "officialCount": 31,
+      "listedText": "31 results",
+      "captured": 31,
+      "koListed": 31,
+      "uniquePrimaryCount": 31
+    },
+    {
+      "category": "dining",
+      "label": "식음",
+      "url": "https://www.hongkongdisneyland.com/dining/",
+      "officialCount": 39,
+      "listedText": "39 results",
+      "captured": 39,
+      "koListed": 39,
+      "uniquePrimaryCount": 37
+    },
+    {
+      "category": "guest-services",
+      "label": "게스트 서비스",
+      "url": "https://www.hongkongdisneyland.com/guest-services/",
+      "officialCount": 60,
+      "listedText": "60 results",
+      "captured": 60,
+      "koListed": 58,
+      "uniquePrimaryCount": 60
+    },
+    {
+      "category": "recreation",
+      "label": "레크리에이션",
+      "url": "https://www.hongkongdisneyland.com/recreation/",
+      "officialCount": 5,
+      "listedText": "5 results",
+      "captured": 5,
+      "koListed": 5,
+      "uniquePrimaryCount": 5
+    },
+    {
+      "category": "destinations",
+      "label": "파크·리조트",
+      "url": "https://www.hongkongdisneyland.com/maps/",
+      "officialCount": 2,
+      "listedText": "2 results",
+      "captured": 2,
+      "koListed": 2,
+      "uniquePrimaryCount": 2
+    },
+    {
+      "category": "hotels",
+      "label": "호텔",
+      "url": "https://www.hongkongdisneyland.com/hotels/",
+      "officialCount": 3,
+      "listedText": "상단 호텔 탐색 메뉴",
+      "captured": 3,
+      "koListed": 3,
+      "uniquePrimaryCount": 3
+    }
+  ],
+  "totalRows": 255,
+  "uniqueFacilitiesAndPrograms": 245,
+  "deduplicatedDirectoryRows": 10,
+  "geocoded": 185,
+  "amenityPoints": 247,
+  "amenityServiceRows": 261,
+  "notes": [
+    "영문 디렉터리 목록, 지도 목적지 목록, 공식 호텔 탐색 메뉴 기준. 호텔과 공원이 제공하는 모든 개별 이벤트·장비의 공식 총계는 공개되지 않았다.",
+    "상점·식당 이중 등재 2곳과 어트랙션·공연 이중 등재 8개는 이름과 장소를 대조해 통합했다.",
+    "서비스별 지도 하위 지점은 개별 서비스 안에서 열람하며 시설·프로그램 건수에 더하지 않는다.",
+    "공식 좌표는 시설 대표 지점이다. 기기·입구의 실측 좌표와 다를 수 있다.",
+    "최소 신장 0은 공식 Any Height, null은 수치 미확인을 뜻한다.",
+    "한국어 목록에 없는 게스트 서비스 두 건은 영어 공식 페이지와 편집 번역명을 함께 싣는다."
+  ],
+  "dateScheduleCoverage": {
+    "2026-12-18": 94,
+    "2026-12-19": 93,
+    "2026-12-20": 11
+  },
+  "withPublishedDuration": 6,
+  "amenityGeocoded": 247,
+  "withDateSchedules": 94,
+  "withPhotoReference": 245
+}

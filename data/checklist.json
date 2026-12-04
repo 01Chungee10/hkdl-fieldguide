@@ -1,0 +1,223 @@
+[
+  {
+    "id": "before",
+    "title": "출발 전 준비와 예약",
+    "note": "수량은 가족이 준비하기 편한 기준입니다.",
+    "rows": [
+      {
+        "item": "여권·항공권·호텔 바우처",
+        "note": "여권은 인원별 1개. 보호자 두 기기에 오프라인 바우처 사본 저장.",
+        "sourceTopic": "packing-docs"
+      },
+      {
+        "item": "파크 입장권과 방문 예약",
+        "note": "권종, 날짜, 인원, 방문 예약 완료 화면을 서로 대조.",
+        "sourceTopic": "ticket-days"
+      },
+      {
+        "item": "공식 앱·모바일 데이터·결제",
+        "note": "앱 로그인·입장권 연결, eSIM/로밍과 해외 결제 카드 확인.",
+        "sourceTopic": "app-and-reentry"
+      },
+      {
+        "item": "호텔에 생일 문의",
+        "note": "여행사 예약에도 가능한 서비스, 증빙, 추가 요금과 신청 마감 확인.",
+        "sourceTopic": "birthday-email"
+      },
+      {
+        "item": "선택 체험 예약",
+        "note": "케이크·캐릭터 식사·공주 체험·호텔 워크숍 중 참여할 것만 예약 조건 확인.",
+        "sourceTopic": "birthday-cake"
+      },
+      {
+        "item": "충전 용품",
+        "note": "G형 어댑터 1~2개, 케이블, 항공사 규정을 충족하는 기내 휴대 보조배터리.",
+        "sourceTopic": "packing-power"
+      },
+      {
+        "item": "겉옷·우비·여벌옷",
+        "note": "가족별 겉옷과 우비, 어린이 여벌옷·양말, 젖은 옷용 봉투.",
+        "sourceTopic": "packing-power"
+      },
+      {
+        "item": "물병·세면도구·작은 가방",
+        "note": "물병과 칫솔·치약은 1인 1세트. 파크 가방 크기와 반입 제한 확인.",
+        "sourceTopic": "packing-park"
+      },
+      {
+        "item": "정품 교환 핀·마개",
+        "note": "아이별 교환용 핀, 여분 고정 마개, 랜야드 또는 작은 파우치.",
+        "sourceTopic": "pins-rules"
+      },
+      {
+        "item": "사인북·펜·수집 노트",
+        "note": "어린이별 노트, 굵은 펜 1~2개, A4 파일과 작은 지퍼백.",
+        "sourceTopic": "packing-collect"
+      },
+      {
+        "item": "종이 지도·현장 요약 PDF",
+        "note": "출발 전 PDF 내려받기. 호텔과 공항 이동 정보를 오프라인으로 열어 보기.",
+        "sourceTopic": "packing-docs"
+      },
+      {
+        "item": "귀국편 출발 터미널·수하물 마감",
+        "note": "항공사와 공항 출발편을 대조하고 호텔에서 짐을 찾을 시간을 정하기.",
+        "sourceTopic": "airport-back"
+      }
+    ]
+  },
+  {
+    "id": "pickup",
+    "title": "현장 수령품과 체험",
+    "note": "재고, 여행 기간 운영 여부와 수령 마감은 신청·구매 전에 확인하세요.",
+    "rows": [
+      {
+        "item": "호텔 짐 보관증·주간 활동표",
+        "note": "벨 데스크에서 짐 보관증, 프런트에서 이번 주 호텔 활동표 요청.",
+        "sourceTopic": "hotel-bags"
+      },
+      {
+        "item": "생일 배지·첫 방문 배지",
+        "note": "입장 후 City Hall에서 생일 날짜와 첫 방문 여부를 설명하고 가능 여부 문의.",
+        "sourceTopic": "birthday-button"
+      },
+      {
+        "item": "파크 지도·가이드",
+        "note": "입구 또는 City Hall에서 종이 지도 제공 여부 확인. 대안은 내려받은 지도.",
+        "sourceTopic": "packing-docs"
+      },
+      {
+        "item": "공식 교환 핀·시즌 핀",
+        "note": "교환은 정품을 지참하고 캐스트에게 요청. 새 핀·미스터리 세트는 유료 구매.",
+        "sourceTopic": "pins-shops"
+      },
+      {
+        "item": "픽사 매직 패스포트",
+        "note": "Main Street Collectibles에서 현재 판본·가격, 아이별 보상 조건 확인 후 구매.",
+        "sourceTopic": "passport-pixar"
+      },
+      {
+        "item": "스탬프·완성 메달",
+        "note": "공식 16행을 실제 책과 대조. 완성본을 직원에게 보여 주고 당일 교환처·재고 확인.",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "앤트맨 관련 스티커",
+        "note": "미션 운영 여부와 점수·재고 조건은 현장에서 확인.",
+        "sourceTopic": "ant-man-mission"
+      },
+      {
+        "item": "캐릭터 사인·스티커",
+        "note": "캐릭터와 캐스트에게 예의를 갖춰 요청. 제공 여부는 당일 다름.",
+        "sourceTopic": "draw-meet"
+      },
+      {
+        "item": "애니메이션 아카데미 그림",
+        "note": "수업 회차와 캐릭터를 확인해 참여. 직접 그린 종이를 A4 파일에 보관.",
+        "sourceTopic": "draw-meet"
+      },
+      {
+        "item": "호텔 미션 카드와 보상",
+        "note": "프런트·활동 데스크에서 시작 장소, 완료 후 수령처와 시간 확인.",
+        "sourceTopic": "guest-quest"
+      },
+      {
+        "item": "시즌 워크숍 완성품",
+        "note": "당일 활동표와 신청 조건을 보고 쿠키·풍선 등 선택 체험 작품 수령.",
+        "sourceTopic": "guest-craft"
+      },
+      {
+        "item": "시즌 엽서·행사 한정 상품",
+        "note": "행사장이나 판매점에서 가격, 수량과 종료일 확인.",
+        "sourceTopic": "christmas-merch"
+      }
+    ]
+  },
+  {
+    "id": "stamps",
+    "title": "픽사 매직 패스포트 스탬프 16곳",
+    "note": "공식 목록 순서입니다. 키오스크 7곳, 수동 9곳이며 판타지랜드 상품 카트 두 행은 공식 시설 ID가 서로 다릅니다. 실물 책의 도안과 위치를 대조하세요.",
+    "rows": [
+      {
+        "item": "Assay Office",
+        "note": "그리즐리 걸치 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "\"it's a small world\"",
+        "note": "판타지랜드 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Professor Porter’s Trading Post",
+        "note": "어드벤처랜드 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "The Archive Shop",
+        "note": "미스틱 포인트 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "The Curiosity Shop",
+        "note": "메인 스트리트 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "The Expo Shop",
+        "note": "투모로우랜드 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "the train bridge at Grizzly Gulch",
+        "note": "그리즐리 걸치 · 키오스크",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Andy’s Engine",
+        "note": "토이 스토리 랜드 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Castle View Gifts",
+        "note": "메인 스트리트 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Center Street Boutique",
+        "note": "메인 스트리트 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Fantasyland Merchandise Cart",
+        "note": "판타지랜드 · 수동 · 동명 카트 ① (책 도안 대조)",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Fantasyland Merchandise Cart",
+        "note": "판타지랜드 · 수동 · 동명 카트 ② (책 도안 대조)",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Tomorrowland Merchandise Cart",
+        "note": "투모로우랜드 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Travelling Traders",
+        "note": "월드 오브 프로즌 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Tropical Traders",
+        "note": "어드벤처랜드 · 수동",
+        "sourceTopic": "passport-loop"
+      },
+      {
+        "item": "Andy’s Toy Box",
+        "note": "토이 스토리 랜드 · 수동",
+        "sourceTopic": "passport-loop"
+      }
+    ]
+  }
+]

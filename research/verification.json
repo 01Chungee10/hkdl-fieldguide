@@ -1,0 +1,64 @@
+{
+  "decodedQR": 97,
+  "pdf": [
+    {
+      "file": "check",
+      "pages": 3,
+      "size": 379359,
+      "renderedPages": 3,
+      "pageSizes": "A4",
+      "links": 0,
+      "inkRange": [
+        0.0635,
+        0.0747
+      ]
+    },
+    {
+      "file": "full",
+      "pages": 140,
+      "size": 8459080,
+      "renderedPages": 140,
+      "pageSizes": "A4",
+      "links": 1098,
+      "inkRange": [
+        0.0402,
+        0.1617
+      ]
+    },
+    {
+      "file": "maps",
+      "pages": 8,
+      "size": 1254920,
+      "renderedPages": 8,
+      "pageSizes": "A4",
+      "links": 3,
+      "inkRange": [
+        0.0565,
+        0.3335
+      ]
+    },
+    {
+      "file": "pocket",
+      "pages": 3,
+      "size": 452263,
+      "renderedPages": 3,
+      "pageSizes": "A4",
+      "links": 3,
+      "inkRange": [
+        0.0907,
+        0.0953
+      ]
+    }
+  ],
+  "checked": "2026-12-04",
+  "mobileBrowser": "Chromium · desktop viewport & touch emulation",
+  "mapPoints": 490,
+  "walkingRoutes": 12,
+  "segments": 53,
+  "walkingEdgesChecked": 1745,
+  "offline": "최초 접속·캐시 설치 후 네트워크를 차단하고 체크리스트와 둘째 날 보행 지도를 다시 열어 확인",
+  "officialDirectoryRows": 255,
+  "uniqueRecords": 245,
+  "calendarZone": "Asia/Hong_Kong",
+  "qaNote": "반응형 검증은 9개 뷰포트에서 실시. 실제 아이의 키·기호·대기시간·임시 이동 통제는 현장 확인."
+}
