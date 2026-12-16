@@ -23,9 +23,9 @@ function checkList(lines){
 function ordered(list,labels){return array(list).map(x=>labels.includes(x.id)?x:null).filter(Boolean)}
 function routeSummary(r,brief=false){
  const stops=array(r.stops);
- const line=s=>`<div class="p-stop"><strong>${h(s.time||'이동')}</strong><div><b>${h(s.title||s.place)}</b>${s.note?`<p>${h(s.note)}</p>`:''}</div></div>`;
+ const line=s=>`<div class="p-stop"><strong>${s.code?'<span style="color:'+r.color+';font-size:11pt">'+s.code+'</span><br>':''}${h(s.time||'이동')}</strong><div><b>${h(s.title||s.place)}</b>${s.note?`<p>${h(s.note)}</p>`:''}</div></div>`;
  const context=[r.conditions&&h(plain(r.conditions)),r.calendarUrl&&anchor(r.calendarUrl,'이날 공식 운영 캘린더')].filter(Boolean).join(' · ');
- return `<article class="p-route"><h3>${h(r.title)}</h3><p>${h(r.summary)}</p>${context?`<p class="small">${context}</p>`:''}${stops.map(line).join('')}${!brief&&array(r.alternatives).length?'<h4>현장 대안</h4>'+items(r.alternatives):''}</article>`
+ return `<article class="p-route"><h3 style="color:${r.color||"inherit"}">${r.symbol||""} ${h(r.title)}</h3><p>${h(r.summary)}</p>${context?`<p class="small">${context}</p>`:''}${stops.map(line).join('')}${!brief&&array(r.alternatives).length?'<h4>현장 대안</h4>'+items(r.alternatives):''}</article>`
 }
 function personal(){
  if(!priv)return null;
@@ -37,7 +37,7 @@ function qrLine(d,link,label,show=false){
  return `<div class="qrline">${src&&/^(?:\.\/)?(?:assets\/qr|qr)\/[A-Za-z0-9_.-]+\.(?:svg|png)$/.test(src)?`<img src="${h(src)}" alt="${h(label)} QR">`:''}<span>${anchor(link,label)}${show?'<small>'+h(link)+'</small>':''}</span></div>`;
 }
 function core(d){return `<div class="qr-grid">${qrLine(d,coreLinks.app,'공식 앱 · 대기시간')}${qrLine(d,coreLinks.calendar,'공식 운영 캘린더')}${qrLine(d,coreLinks.map,'공식 파크 지도')}</div>`}
-function maps(d){return mapSheets.map(([key,title])=>bsection('map-'+key,title,`<img class="map-sheet" src="maps/${key}.svg" alt="${h(title)}"><p class="small">운휴·공사·행사 통제는 현장 안내를 따르세요. 지도에 표시된 지점의 정확도와 출처는 범례에서 확인하세요.</p>`,'sheet'))}
+function maps(d){return mapSheets.map(([key,title])=>bsection('map-'+key,title,`<img class="map-sheet" src="maps/${['routes','resort','airport-route'].includes(key)?'day-':''}${key}.svg"  alt="${h(title)}"><p class="small">운휴·공사·행사 통제는 현장 안내를 따르세요. 지도에 표시된 지점의 정확도와 출처는 범례에서 확인하세요.</p>`,'sheet'))}
 function checklistGroups(d){
  return array(d.checklist).map(g=>g.id==='stamps'?landPassport():bsection('check-'+g.id,g.title,`<p class="small">${h(g.note)}</p><div class="paper-checks">${g.rows.map(x=>`<div class="checkrow"><i></i><div><b>${h(x.item)}</b><p>${h(x.note)}</p></div></div>`).join('')}</div>`, 'check-part'));
 }
@@ -106,7 +106,7 @@ function audit(d){
  return `<table class="audit"><thead><tr><th>공식 목록</th><th>공식</th><th>수록</th><th>대조 결과</th></tr></thead><tbody>${array(x.counts).map(c=>`<tr><th>${h(c.category)}</th><td>${h(c.official??'미확인')}</td><td>${h(c.included??'미확인')}</td><td>${h(c.note)}</td></tr>`).join('')}</tbody></table>${items(x.limitations)}`;
 }
 const isAlt=r=>r.kind==='alternative'||r.group==='alternative'||r.kind==='scenario'||String(r.id).startsWith('alt-');
-const scheduleKey='<p class="small">이동·식사·휴식은 가족 권장 시각입니다. 공연 시작과 운영시간은 날짜별 공식 안내를 따릅니다. 한국 도착일만 한국 시각입니다.</p>';
+const scheduleKey='<p class="small">● 18일　◆ 19일　■ 20일　▲ 21일　｜ 숫자는 날짜별 방문 순서 · 홍콩 현지 시각, 귀국 후 한국 시각</p>';
 function allSections(d){
  const days=scheduleDays(d),dayIds=new Set(days.map(route=>route.id));
  const otherRoutes=d.routes.filter(route=>!isAlt(route)&&!dayIds.has(route.id));
@@ -141,7 +141,7 @@ function allSections(d){
  ].filter(s=>s&&s.content);
 
  }
- if(kind==='maps')return [...maps(d),landPassport(),bsection('walk','코스별 방문 순서',roster.map(r=>`<div class="p-compact"><h3>${h(r.title)}</h3><p>${h(array(r.stops).map(s=>s.title||s.place).join(' → '))}</p></div>`).join('')+core(d),'pocket-page')];
+ if(kind==='maps')return [...maps(d),landPassport(),bsection('walk','코스별 방문 순서',roster.map(r=>`<div class="p-compact"><h3 style="color:${r.color||"inherit"}">${r.symbol||""} ${h(r.title)}</h3><p>${h(array(r.stops).map(s=>s.title||s.place).join(' → '))}</p></div>`).join('')+core(d),'pocket-page')];
  if(kind==='check')return [booked,...checklistGroups(d),collectingExperiences()].filter(Boolean);
  const sections=[booked,bsection('itineraries','여행 동선',scheduleKey+roster.map(r=>routeSummary(r)).join('')+core(d)),hotelChapter(d),collectingExperiences(),visitorStops(d),alternatives.length?bsection('alternatives','상황별 대안',alternatives.map(r=>routeSummary(r)).join('')):null,...maps(d),...group(d.topics,x=>x.group||'테마 가이드',topicHtml,'topic-'),...group(d.catalog,typeOf,facility,'facilities-'),...checklistGroups(d),bsection('video','현장 영상과 장면',d.videos.map(v=>`<article class="p-video">${videoBlock(v,{print:true})}<div class="qr-grid">${v.scenes?.length?v.scenes.map(s=>qrLine(d,sceneUrl(v,s),timestamp(s.seconds))).join(''):qrLine(d,v.url,'영상 열기')}</div></article>`).join('')),bsection('audit','수록 현황과 미확인 정보',audit(d)),bsection('sources','자료 출처',`<ol class="source-index">${[...lookup.entries()].map(([addr,x])=>`<li>${anchor(addr,x.title)}<small>${h(addr)}</small></li>`).join('')}</ol>`)].filter(Boolean);return sections;
 }

@@ -63,7 +63,7 @@ function timeline(data,day) {
     const video=stop.scene&&data.videos.find(v=>v.id===stop.scene.video);
     const moment=video?.scenes.find(s=>s.seconds===stop.scene.seconds);
     const snapshot=moment?sceneCard(sceneUrl(video,moment),moment.note):'';
-    return '<li><div class="schedule-clock">'+h(stop.time)+'</div><div class="schedule-step"><h3>'+h(stop.title)+'</h3><p>'+h(stop.note)+'</p>'+
+    return '<li><div class="schedule-clock"><span style="color:'+day.color+'">'+h(stop.code)+'</span> '+h(stop.time)+'</div><div class="schedule-step"><h3>'+h(stop.title)+'</h3><p>'+h(stop.note)+'</p>'+
       (links.length?'<div class="schedule-links">'+links.join('')+'</div>':'')+
       (snapshot|| (photo?photoCredit(photo):''))+'</div></li>';
   });
@@ -97,10 +97,12 @@ export function scheduleView(data,id='') {
   const days=scheduleDays(data);
   const day=days.find(row=>row.date===id||row.id===id)||days[0];
   if(!day) return '<p>여행 일정을 불러올 수 없습니다.</p>';
-  const map=day.mapRoute?link(day.mapHref||'#map/'+day.mapRoute,day.mapLabel):'';
+  const dayMaps={'west':['airport-route','resort','routes'],'east':['resort','routes'],'arrival':['resort','airport-route'],'return':['airport-route']};
+  const numbered=(dayMaps[day.id]||[]).map(k=>link('maps/day-'+k+'.svg',{'routes':'파크 일정 번호 지도','resort':'호텔 일정 번호 지도','airport-route':'공항 이동 지도'}[k])).join('');
+  const map=numbered+(day.mapRoute?link(day.mapHref||'#map/'+day.mapRoute,day.mapLabel):'');
   const alternatives=day.alternatives?.length?'<section class="schedule-alternatives"><h2>일정을 줄일 때</h2><ul>'+day.alternatives.map(row=>'<li>'+h(row)+'</li>').join('')+'</ul></section>':'';
   return '<article class="schedule-page"><header class="pagehead"><h1>날짜별 여행 일정</h1><p>12월 18–21일 · 할리우드 호텔 2박, 파크 이틀</p></header>'+
-    dayPicker(days,day)+'<header class="schedule-day"><h2>'+h(day.title)+'</h2><p>'+h(day.summary)+'</p><p class="schedule-hours">'+h(day.conditions)+'</p>'+
+    dayPicker(days,day)+'<header class="schedule-day"><h2 style="color:'+day.color+'">'+day.symbol+' '+h(day.title)+'</h2><p>'+h(day.summary)+'</p><p class="schedule-hours">'+h(day.conditions)+'</p>'+
     (map?'<div class="schedule-links">'+map+'</div>':'')+'</header>'+timeline(data,day)+alternatives+
     socialBlock(data,{day:day.date,compact:true})+officialTimes(data,day)+'</article>';
 }
