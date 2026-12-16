@@ -75,3 +75,5 @@ html[data-kind=pocket] .sheet .small{font-size:8pt;margin:0}
  html[data-kind=pocket] :is(#gifts,#new-tips,#views,#quiz) :is(h3,h4,p,ol,li,.p-compact){margin-block:1mm}
  html[data-kind=pocket] :is(#gifts,#new-tips,#views,#quiz) h2{margin:2mm 0;padding:1mm 0}
 }
+
+.quickday{border-left:3pt solid;padding:2mm 3mm;background:#f4f7f7;margin-top:3mm;font-size:9pt;line-height:1.45}.quickday p{margin:0}

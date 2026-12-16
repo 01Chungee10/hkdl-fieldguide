@@ -25,7 +25,7 @@ function routeSummary(r,brief=false){
  const stops=array(r.stops);
  const line=s=>`<div class="p-stop"><strong>${s.code?'<span style="color:'+r.color+';font-size:11pt">'+s.code+'</span><br>':''}${h(s.time||'이동')}</strong><div><b>${h(s.title||s.place)}</b>${s.note?`<p>${h(s.note)}</p>`:''}</div></div>`;
  const context=[r.conditions&&h(plain(r.conditions)),r.calendarUrl&&anchor(r.calendarUrl,'이날 공식 운영 캘린더')].filter(Boolean).join(' · ');
- return `<article class="p-route"><h3 style="color:${r.color||"inherit"}">${r.symbol||""} ${h(r.title)}</h3><p>${h(r.summary)}</p>${context?`<p class="small">${context}</p>`:''}${stops.map(line).join('')}${!brief&&array(r.alternatives).length?'<h4>현장 대안</h4>'+items(r.alternatives):''}</article>`
+ return `<article class="p-route"><h3 style="color:${r.color||"inherit"}">${r.symbol||""} ${h(r.title)}</h3><p>${h(r.summary)}</p>${context?`<p class="small">${context}</p>`:''}${stops.map(line).join('')}${brief&&r.extra?'<div class="quickday" style="border-color:'+r.color+'"><b style="color:'+r.color+'">'+(r.id==='arrival'?'귀국편 수속 · 홍콩 현지 시각':'공연 회차와 현장 메모 · 당일 앱 확인')+'</b>'+r.extra.map(v=>'<p>'+h(v)+'</p>').join('')+'</div>':''}${!brief&&array(r.alternatives).length?'<h4>현장 대안</h4>'+items(r.alternatives):''}</article>`
 }
 function personal(){
  if(!priv)return null;

@@ -103,6 +103,6 @@ export function scheduleView(data,id='') {
   const alternatives=day.alternatives?.length?'<section class="schedule-alternatives"><h2>일정을 줄일 때</h2><ul>'+day.alternatives.map(row=>'<li>'+h(row)+'</li>').join('')+'</ul></section>':'';
   return '<article class="schedule-page"><header class="pagehead"><h1>날짜별 여행 일정</h1><p>12월 18–21일 · 할리우드 호텔 2박, 파크 이틀</p></header>'+
     dayPicker(days,day)+'<header class="schedule-day"><h2 style="color:'+day.color+'">'+day.symbol+' '+h(day.title)+'</h2><p>'+h(day.summary)+'</p><p class="schedule-hours">'+h(day.conditions)+'</p>'+
-    (map?'<div class="schedule-links">'+map+'</div>':'')+'</header>'+timeline(data,day)+alternatives+
+    (map?'<div class="schedule-links">'+map+'</div>':'')+'</header>'+timeline(data,day)+(day.extra?'<section class="schedule-alternatives"><h2>시간표 메모</h2>'+day.extra.map(t=>'<p>'+h(t)+'</p>').join('')+'</section>':'')+alternatives+
     socialBlock(data,{day:day.date,compact:true})+officialTimes(data,day)+'</article>';
 }
