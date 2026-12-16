@@ -76,6 +76,11 @@ function home() {
   <div class="home-grid"><section><div class="section-head"><h2>파크에서 해 볼 것</h2></div><div class="fieldlinks">
   ${row('stamps','main-street','메인 스트리트에서 패스포트 시작','책을 구할 곳, 첫 도장 3곳, 메달 교환','stamp')}
   ${row('gacha','','판타지 가든 가챠 매직','크리스마스 캡슐과 인형 뽑는 곳','bag')}
+  ${row('topic','birthday-button','생일·첫 방문 배지','입장하면 City Hall에서 문의','stamp')}
+  ${row('topic','disney-quiz','디즈니 퀴즈와 스티커','아이와 미리 정답 연습','book')}
+  ${row('topic','character-meeting-tips','캐릭터 미팅','더피·마블·공주·푸','map')}
+  ${row('topic','frozen-mini-figurines','겨울왕국 피규어 골라 담기','유료 체험 · 당일 재고 확인','bag')}
+  ${row('topic','citygate-disney-outlet','귀국일 디즈니 아울렛','퉁청 Citygate · 여유 시 선택','bag')}
   ${row('spots','','사진 스팟과 방문객 팁','게시물에서 확인한 장소를 동선에 맞춰 찾기','map')}
   ${row('scenes','','영상 장면으로 미리 보기','실제 도장 기기, 셔틀 승강장, 공연 시야','book')}
   ${row('topic','calendar-winter','공식 공연 시간표','퍼레이드, 트리 점등, 모멘터스','sun')}</div></section>

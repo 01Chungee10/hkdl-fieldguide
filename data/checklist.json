@@ -130,6 +130,26 @@
         "item": "시즌 엽서·행사 한정 상품",
         "note": "행사장이나 판매점에서 가격, 수량과 종료일 확인.",
         "sourceTopic": "christmas-merch"
+      },
+      {
+        "item": "디즈니 퀴즈·스티커",
+        "note": "City Hall·메인 스트리트 등에서 진행 여부를 묻고, 당일 운영과 재고에 따라 참여.",
+        "sourceTopic": "disney-quiz"
+      },
+      {
+        "item": "캐릭터 미팅·올라프",
+        "note": "앱과 캐스트에게 회차 및 장소 확인. 13:30은 후기일 뿐.",
+        "sourceTopic": "character-meeting-tips"
+      },
+      {
+        "item": "겨울왕국 미니 피규어 통 채우기(선택)",
+        "note": "현장 가격·5분 규칙·재고를 확인하고 구매.",
+        "sourceTopic": "frozen-mini-figurines"
+      },
+      {
+        "item": "시티게이트 아울렛(귀국일 선택)",
+        "note": "최신 할인율·영업시간을 확인하고 공항 도착 목표에 여유가 있을 때만.",
+        "sourceTopic": "citygate-disney-outlet"
       }
     ]
   },

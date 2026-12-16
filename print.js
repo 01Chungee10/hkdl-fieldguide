@@ -128,6 +128,8 @@ function allSections(d){
   bsection('field','날짜별 동선',scheduleKey+days.map(r=>routeSummary(r,true)).join('')),
   bsection('events','공연 시간과 필수 수령처',shows+compact('collectors-fair','facts')+compact('birthday-button','steps',0)+compact('passport-pixar','steps',3)+core(d),'pocket-page'),
   bsection('decisions','상황별 대안과 공항 복귀',shortDecision+compact('hotel-bags','steps')+compact('resort-shuttles','facts')+compact('airport-back','facts'),'pocket-page'),
+  bsection('new-tips','현장 추가 꿀팁',compact('character-meeting-tips','steps',0)+compact('frozen-market','steps',3)+compact('frozen-mini-figurines','steps',0)+compact('show-castle','steps',3)+compact('tree-night','steps',3)+compact('citygate-disney-outlet','steps',0),'pocket-page'),
+  bsection('quiz','아이와 디즈니 퀴즈',compact('disney-quiz','steps',1)+topicSection(byId.get('disney-quiz'),'facts','h4'),'pocket-page'),
   landPassport(),collectingExperiences(),hotelChapter(d,true)
  ].filter(s=>s&&s.content);
 

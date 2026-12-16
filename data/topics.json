@@ -128,7 +128,8 @@
     "facts": [
       "공식 규정은 핀 대 핀 교환으로 별도 캐스트 교환료를 기재하지 않는다. 판매 상품·게임은 유료다.",
       "금속 재질이나 뒷면 모양 하나만으로 진품 판정을 보장할 수 없다. 한국 구매 시 판매처·제품 포장 확인, 출처가 불분명하면 현지 공식점 이용.",
-      "보관용 한정판과 교환용 핀을 나눠 아이가 소중한 핀을 건네지 않게 한다."
+      "보관용 한정판과 교환용 핀을 나눠 아이가 소중한 핀을 건네지 않게 한다.",
+      "후기에는 3개까지라는 설명도 있으나 공식 규정은 캐스트 1명당 최대 2개다. 스태프가 이미 가진 디자인은 교환 대상에서 제외한다. 숨은 디자인은 우연히 발견할 수 있으나 보장되지 않는다."
     ],
     "places": [
       "Main Street Collectibles",
@@ -208,6 +209,36 @@
     ]
   },
   {
+    "id": "citygate-disney-outlet",
+    "title": "퉁청 시티게이트 디즈니 굿즈 할인점",
+    "group": "핀·수집",
+    "summary": "공항 인근 Tung Chung의 Citygate Outlets에 있는 Hong Kong Disneyland Treasures를 귀국일 선택 코스로 검토한다.",
+    "steps": [
+      "Citygate Outlets 5층 504호. 공식 몰 안내: 평일 11:30–20:30, 주말/공휴일 11:00–21:30. 방문일 운영은 몰 페이지에서 재확인.",
+      "2025년 11월 7일 영상 후기에 대상 상품 1개 50%, 2개 이상 70% 할인 사례가 있었으나 지정가 상품·별도 조건이 있었고 현재 동일 행사 보장 없음.",
+      "12월 20일에는 호텔에서 짐을 찾고 충분히 일찍 이동할 수 있을 때만 호텔 → 퉁청 → 공항을 선택한다. 18:00 공항 도착 목표를 지키기 어려우면 쇼핑 대신 공항으로 직행한다."
+    ],
+    "items": [
+      "쇼핑 예산·쇼핑백·수하물 여유"
+    ],
+    "facts": [
+      "파크 한정품과 아울렛 상품·재고는 다를 수 있다. 최신 할인율/구매 수량 조건은 매장 가격표로 확인.",
+      "가족의 귀국편은 21:00경 출발이므로 쇼핑은 필수가 아니라 여유가 있을 때만."
+    ],
+    "places": [],
+    "status": "매장 주소·영업시간 공식 확인 / 할인은 2025년 영상 후기",
+    "sources": [
+      {
+        "title": "Citygate Outlets · Hong Kong Disneyland Treasures",
+        "url": "https://www.citygateoutlets.com.hk/en/brands/hong-kong-disneyland-treasures-200553/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "공식 매장 층·번호 및 영업시간"
+      }
+    ]
+  },
+  {
     "id": "passport-pixar",
     "title": "픽사 매직 패스포트 구매와 메달 수령",
     "group": "미션·스탬프",
@@ -217,7 +248,8 @@
       "픽사 로고가 있는 책을 고른다. 2026년 6월 현지 출시가는 한 권 HK$149, 두 권 HK$298. 오늘 판매가와 책 한 권당 보상 수량을 확인한다. 리조트 공식 결제수단에는 홍콩달러 현금, 비자·마스터카드, 옥토퍼스가 있다.",
       "첫 수동 도장은 센터 스트리트 부티크로 표기된 위치에서 찍는다. 공식 지도에서 메인 스트리트 컬렉터블즈 매장과 같은 자리에 찍힌 핀이다. 가까운 엠포리엄 쪽 큐리오시티 숍은 키오스크, 코너 카페에서 성 쪽으로 더 가면 보이는 캐슬 뷰 기프트 야외 카트는 수동이다.",
       "키오스크는 도안이 같은 책장을 홈에 넣고, 수동 기기는 책을 맞춘 뒤 손잡이를 누른다. 카트가 닫혔으면 가장 가까운 상품 매장에 빈 도안을 보여 준다.",
-      "모든 도안을 채워 완성한 책을 아침에 확인한 카운터에 보여 준다. 현지 출시 보도와 7월 방문 영상에서 안내한 메인 스트리트 컬렉터블즈가 교환 문의처다."
+      "모든 도안을 채워 완성한 책을 아침에 확인한 카운터에 보여 준다. 현지 출시 보도와 7월 방문 영상에서 안내한 메인 스트리트 컬렉터블즈가 교환 문의처다.",
+      "City Hall에서 생일 배지를 먼저 받은 뒤 컬렉터블즈에서 현재 패스포트 판본을 확인하고 구매한다. 후기 속 책의 가격·명칭만 보고 구매하지 않는다."
     ],
     "items": [
       "공식 파크 지도 또는 내려받은 지도",
@@ -226,7 +258,8 @@
     "facts": [
       "도장을 찍는 곳은 현행 공식 지도에 16곳(키오스크 7, 수동 9)으로 표시된다. 구매할 때 책 안쪽의 도안과 교환 조건을 확인한다.",
       "개인 수첩에도 도장을 찍어도 되는지는 현장 직원에게 묻는다. 공식 메달은 매직 패스포트 완성 보상이다.",
-      "픽사 친구들 사진 스티커 세트(Pixar Pals Snapshot Set)는 선택 구매 상품이다."
+      "픽사 친구들 사진 스티커 세트(Pixar Pals Snapshot Set)는 선택 구매 상품이다.",
+      "첨부 후기의 Wondrous Book(약 HK$80)·City Hall 구매·스티커 교환은 현재 픽사 Magic Passport와 일치하지 않아 현행 조건으로 사용하지 않는다. 공식 안내의 완료 보상은 Pixar Mystery Medallion이며, 현재 가격·판매처·수량·교환 마감은 계산대에서 확인한다."
     ],
     "places": [
       "Main Street Collectibles",
@@ -487,7 +520,9 @@
     "steps": [
       "“We are celebrating our child’s birthday. The birthday was yesterday. May we have a birthday button?”",
       "직원에게 날짜 요건과 증빙 유무를 확인한다. 가족이 처음 왔다면 “It’s our first visit. Do you have first-visit buttons today?”라고 이어 묻는다.",
-      "배지를 옷 앞에 달고 캐릭터 만남이나 가족 사진을 이어 간다."
+      "배지를 옷 앞에 달고 캐릭터 만남이나 가족 사진을 이어 간다.",
+      "가족 중 생일이 며칠 전이었던 사람도 실제 생일 날짜를 말하고 함께 축하할 수 있는지 묻는다. “We are also celebrating a birthday earlier this month. Is a birthday button available?”",
+      "증빙 요청에 대비해 여권을 챙기되, 홍콩에서 배지 발급에 원본 신분증이 반드시 필요하다는 공식 규정은 확인되지 않았다."
     ],
     "items": [
       "입장권·호텔 안내",
@@ -495,7 +530,8 @@
     ],
     "facts": [
       "공식 페이지는 City Hall에서 생일 버튼을 받으라고 안내하고, 여행 편집 매체는 무료라고 설명한다. 생일 다음날 허용범위와 증빙 기준은 공식 명시 없음.",
-      "첫 방문 배지·생일 스티커·캐스트의 개인 축하 인사는 당일 재고와 상황에 따라 문의하는 항목. 캐릭터 선물이나 별도 무료 식사를 기대 일정에 넣지 않는다."
+      "첫 방문 배지·생일 스티커·캐스트의 개인 축하 인사는 당일 재고와 상황에 따라 문의하는 항목. 캐릭터 선물이나 별도 무료 식사를 기대 일정에 넣지 않는다.",
+      "배지를 옷 앞에 달면 캐스트·캐릭터가 알아보고 축하할 수 있다는 방문 후기. 축하 인사·선물은 보장되지 않는다. 미국 파크의 신분증 불필요 안내를 홍콩 규정으로 간주하지 않는다."
     ],
     "places": [
       "City Hall",
@@ -526,6 +562,14 @@
         "visit": null,
         "checked": "2026-12-04",
         "note": "개별 방문 후기 본문. 생일 당일이 아닌 방문의 공식 조건은 확인되지 않음"
+      },
+      {
+        "title": "공식 생일 안내 · Celebrate Your Special Day with Magic",
+        "url": "https://www.hongkongdisneyland.com/hkdl/celebrate-your-special-days/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "City Hall 생일 배지 안내; 생일월/증빙 허용 조건 미명시"
       }
     ]
   },
@@ -888,14 +932,16 @@
     "steps": [
       "시장에서 Snowgies Hot Chocolate·Snowgies Custard Bun과 11.19 출시 Arendellian Gacha Snowglobe의 가격을 본다.",
       "Olaf’s Christmas Moment, 안나와 엘사, Kristoff’s Sven-tastic Surprise, Carolers of Arendelle·Royal Arendellian Troubadours의 당일 회차를 확인한다.",
-      "Golden Crocus Inn에서는 2인용 3단 Arendelle Festive Gala 티세트를 문의한다."
+      "Golden Crocus Inn에서는 2인용 3단 Arendelle Festive Gala 티세트를 문의한다.",
+      "움직이고 눈을 깜박이며 손을 흔드는 올라프와 영어로 대화했다는 방문 후기가 있다. 13:30 전후 등장 또는 통역 지원은 해당 후기의 경험이며, 현장에서 “When and where can we meet Olaf today?”라고 확인한다."
     ],
     "items": [
       "실외 대기용 겉옷·기념품 파우치"
     ],
     "facts": [
       "스노글로브 가챠·음식·장식품은 유료 상품. 만남과 이동형 연출 등장 시각은 변동 가능. 2027년 신규 Frozen Follies 공연은 별도 행사.",
-      "시장 위치는 World of Frozen 구역까지 확인. 개별 매대 위치·가격·인당 횟수·대기시간은 현장 확인."
+      "시장 위치는 World of Frozen 구역까지 확인. 개별 매대 위치·가격·인당 횟수·대기시간은 현장 확인.",
+      "2026 크리스마스 시즌에는 Olaf’s Christmas Moment가 공식 소개되었지만, 정확한 등장 장소·회차·통역 제공 여부와 로봇 운영은 당일 달라질 수 있다. 13:30을 고정 일정으로 잡지 않는다."
     ],
     "places": [
       "World of Frozen",
@@ -930,14 +976,16 @@
     "steps": [
       "공연 직후 Fantasyland가 목적지면 성 광장 쪽, 다음 목적지가 City Hall이면 Main Street를 관람 후보로 둔다.",
       "공연 20~30분 전에 아이 눈높이로 시야·통행선을 확인한다(가족 계획 여유). 수용 인원이 차면 다음 회차를 앱에서 본다.",
-      "퍼레이드가 지나간 직후에는 길을 바로 건너지 말고 캐스트가 통행을 열어 줄 때 이동한다."
+      "퍼레이드가 지나간 직후에는 길을 바로 건너지 말고 캐스트가 통행을 열어 줄 때 이동한다.",
+      "영상 후기의 관람 후보: Main Street의 COFFEE 간판 앞 또는 맞은편, 성 앞 화단 주변, Fantasyland Storybook Theater 옆, 유리 하우스 정면. 공식 관람 구역·통제선과 정확한 위치를 캐스트에게 확인한다. 화단 안에 들어가거나 통행을 막지 않는다."
     ],
     "items": [
       "접이식 큰 의자 대신 편하게 서 있을 신발·겉옷"
     ],
     "facts": [
       "공식 달력 12.18~20 성 공연 11:30·13:30·14:45·16:00·17:45, Friendtastic! 12:30·16:45 HKT. 캐슬 프로그램에 미키·미니, 스티치, 안나·엘사와 벨 등이 등장한다.",
-      "11.19 방문기는 16:45 퍼레이드 관람 후 트리 근처로 이동했다. 이를 여행 주간 고정 시간으로 사용하지 않는다."
+      "11.19 방문기는 16:45 퍼레이드 관람 후 트리 근처로 이동했다. 이를 여행 주간 고정 시간으로 사용하지 않는다.",
+      "공식 Friendtastic! 동선은 Castle Hub에서 Main Street U.S.A. 방향. 후보 장소는 개인 영상 후기이며 실제 통과 여부·정확한 표식·시야는 검증되지 않았다."
     ],
     "places": [
       "Castle of Magical Dreams",
@@ -1001,6 +1049,14 @@
         "visit": null,
         "checked": "2026-12-04",
         "note": "날짜를 열어 파크 영업·공연 배정 직접 확인. 운영 변경 가능"
+      },
+      {
+        "title": "Friendtastic! 현지 관람기",
+        "url": "https://thedisneyspecialist.com/friendtastic-parade-hong-kong-disneyland-review/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "관람 위치 후보 비교; 공식 지정석 아님"
       }
     ]
   },
@@ -1012,14 +1068,16 @@
     "steps": [
       "트리 근접 관람은 Town Square에서 아이 시야를 먼저 본다. 한 발 뒤에서는 나무 전체와 드론을 함께 보기 쉽다.",
       "Momentous는 성 정면과 중앙축을 선택하면 투사 영상에 유리하고, Main Street 쪽 뒤편은 관람 후 출구로 이동하기 쉽다. 난간·가로등에 시야가 가리는지 현장에서 확인한다.",
-      "소리에 민감하면 거리를 두고 귀마개를 준비한다. 공연 후 가족 합류 지점을 미리 정해 둔다."
+      "소리에 민감하면 거리를 두고 귀마개를 준비한다. 공연 후 가족 합류 지점을 미리 정해 둔다.",
+      "기차역 방향(Main Street 역 근처 지상 관람 가능 구역)에서 성을 정면으로 보는 것은 넓은 화각·퇴장 편의의 후기 후보. 성의 낮은 영상과 분수 디테일은 가까운 Castle Hub 정면이 더 유리하다. 역 내부·계단 진입 가능 여부는 현장 통제를 따른다."
     ],
     "items": [
       "이어머프/귀마개(선택)·겉옷"
     ],
     "facts": [
       "공식 달력 12.18~20 트리 점등 18:20, Momentous 21:00 HKT. Momentous는 약 20분. 귀국편이 같은 날 저녁인 가족은 야간 공연을 앞선 방문일로 옮긴다.",
-      "11.19 방문자는 트리 가까운 위치에서 한 시간 이상 기다렸다. 특정 자리와 드론·불꽃 효과는 당일 운영 상황에 달렸다."
+      "11.19 방문자는 트리 가까운 위치에서 한 시간 이상 기다렸다. 특정 자리와 드론·불꽃 효과는 당일 운영 상황에 달렸다.",
+      "야간쇼의 현행 명칭은 Momentous. Disney in the Stars는 과거 공연명이다. 기차역 주변은 가로등이나 관객에 가릴 수 있어 아이 눈높이와 실제 통행선을 먼저 확인한다."
     ],
     "places": [
       "Main Street, U.S.A.",
@@ -1091,6 +1149,22 @@
         "visit": null,
         "checked": "2026-12-04",
         "note": "날짜를 열어 파크 영업·공연 배정 직접 확인. 운영 변경 가능"
+      },
+      {
+        "title": "야간 공연 관람 구역 비교",
+        "url": "https://yourdisney.asia/hongkongdisneyland/best-hong-kong-disneyland-shows-entertainment-guide/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "뒤편과 Castle Hub의 시야 차이; 개인 추천"
+      },
+      {
+        "title": "홍콩 불꽃놀이 관람 위치 비교",
+        "url": "https://www.staycationhk.co/must-visit-attractions/hong-kong-disneyland-fireworks-best-viewing-spot/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "혼잡·시야 차이; 개인 후기"
       }
     ]
   },
@@ -1144,6 +1218,47 @@
     ]
   },
   {
+    "id": "character-meeting-tips",
+    "title": "더피·마블·공주·푸 캐릭터 만나기",
+    "group": "미션·스탬프",
+    "summary": "원하는 캐릭터가 어디에 있는지 앱부터 확인한다. 첫 방문의 만남·사인·사진은 회차와 대기열에 따라 달라진다.",
+    "steps": [
+      "더피와 친구들: Main Street의 Duffy and Friends Play House를 개장 직후 확인한다. 이날 줄이 길면 City Hall과 패스포트 구매부터 끝낸다.",
+      "마블 히어로: Tomorrowland에서 공식 앱 캐릭터 만남을 확인. 15~20분 대기는 개인 후기일 뿐이며 보장되지 않는다.",
+      "공주: Fantasy Gardens 등 앱에 표시된 당일 만남 위치를 확인한다. 크리스마스 기간 Fantasy Gardens의 공식 소개는 Winnie the Pooh and Friends 만남으로, 공주가 자유롭게 걸어 다니는 것은 후기다."
+    ],
+    "items": [
+      "사인북·펜·카메라 또는 휴대전화"
+    ],
+    "facts": [
+      "직원에게 “Who is meeting guests here today?” 또는 “Is there a queue for the character?”라고 묻는다."
+    ],
+    "places": [
+      "Duffy and Friends Play House",
+      "Tomorrowland",
+      "Fantasy Gardens"
+    ],
+    "status": "공식 장소·시즌 프로그램 / 대기시간 및 특정 캐릭터는 현장 확인",
+    "sources": [
+      {
+        "title": "Duffy and Friends Play House",
+        "url": "https://www.hongkongdisneyland.com/en/entertainment/character-meet-linabell-play-house/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "공식 캐릭터 만남 장소"
+      },
+      {
+        "title": "A Disney Christmas",
+        "url": "https://www.hongkongdisneyland.com/events/disney-christmas/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "시즌 캐릭터 만남"
+      }
+    ]
+  },
+  {
     "id": "christmas-merch",
     "title": "시즌 가챠·소원 엽서와 크리스마스 간식",
     "group": "시즌·공연",
@@ -1183,6 +1298,47 @@
         "visit": null,
         "checked": "2026-12-04",
         "note": "공식 행사·시즌 상품과 공연"
+      }
+    ]
+  },
+  {
+    "id": "frozen-mini-figurines",
+    "title": "겨울왕국 미니 피규어 골라 담기",
+    "group": "핀·수집",
+    "summary": "개별 후기에 소개된 유료 Frozen mini figurine 통 채우기 체험. 가챠와는 다른 상품이다.",
+    "steps": [
+      "World of Frozen의 Playhouse in the Woods(숲 속 놀이터) 인근 상품 카트에서 “Is the Frozen mini figurine jar available today?”라고 문의한다.",
+      "후기 기준 5분 이내 작은 피규어들을 용기에 담고 뚜껑이 완전히 닫혀야 한다. 빈 공간을 효율적으로 채우되 무리하게 누르지 않고 직원 안내를 따른다.",
+      "아이가 원하는 캐릭터를 미리 정하고, 1통 가격·시간·재고를 확인한 후 시작한다."
+    ],
+    "items": [
+      "후기 가격 HK$259/통(1통씩 구입 시 2통 HK$518); 가격 변경 가능"
+    ],
+    "facts": [
+      "2024 방문 후기와 이후 여행자 후기에 통 채우기 체험이 소개되었다. 2026년 12월 운영·재고·가격은 공식 미확인.",
+      "Arendellian Gacha Snowglobe 및 Fantasy Gardens Disney Gacha Magic과 각각 다른 체험이다."
+    ],
+    "places": [
+      "World of Frozen",
+      "Playhouse in the Woods"
+    ],
+    "status": "과거 방문 후기 · 현재 운영·가격 확인 필요",
+    "sources": [
+      {
+        "title": "Frozen mini figurine 방문기",
+        "url": "https://www.natsukinkin.tokyo/hkdisneyland-woeldoffrozen-frozen-mini-figurine/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "과거 통 채우기 가격/방법 후기"
+      },
+      {
+        "title": "BYKidO · 숨은 체험",
+        "url": "https://www.bykido.com/blogs/guides-and-reviews-singapore/fun-experiences-you-didn-t-know-at-hong-kong-disney-resort",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "2026 초 카트 위치·5분 체험 후기"
       }
     ]
   },
@@ -1556,6 +1712,82 @@
     ]
   },
   {
+    "id": "disney-quiz",
+    "title": "디즈니 지식 퀴즈와 무료 스티커",
+    "group": "미션·스탬프",
+    "summary": "Cast Member에게 퀴즈 이벤트·스티커 여부를 물어보고, 아이와 짧게 도전한다. 정답을 맞혀도 선물은 당일 운영과 재고에 따라 다르다.",
+    "steps": [
+      "City Hall 출구·메인 스트리트 중간·놀이기구 출구·야간쇼 뒤 출구에서 퀴즈를 진행하는 직원을 만났다는 방문 후기. 직원 상주 및 보상은 미확인.",
+      "직원이 바쁘지 않을 때 “Are there any Disney trivia questions or sticker activities today?”라고 한 번 묻는다.",
+      "가족끼리 아래 질문을 연습하고 영어 답도 함께 익힌다. 정해진 공식 문제지가 아니라 방문 후기와 캐릭터 공식 설정을 바탕으로 재구성했다."
+    ],
+    "items": [
+      "사인북·스티커 노트·펜"
+    ],
+    "facts": [
+      "리나벨의 탐정 도구? 돋보기 (magnifying glass)",
+      "쿠키앤의 대표 간식? 솜사탕 와플 (cotton candy waffle)",
+      "젤라토니의 특기? 그림 그리기 (painting)",
+      "더피는 누구를 위해 만들어졌나? 미키 (Mickey Mouse)",
+      "더피와 셸리메이는 어떤 관계? 친구 (friends)",
+      "셸리메이를 만든 캐릭터? 미니 (Minnie Mouse)",
+      "스티치는 몇 번 실험체? 626 (Experiment 626)",
+      "아이언맨의 본명? 토니 스타크 (Tony Stark)",
+      "올라프의 영어 이름? Olaf",
+      "디즈니 최초 장편 애니메이션 공주? 백설공주 (Snow White)",
+      "현재 홍콩 야간쇼 이름? Momentous",
+      "홍콩 디즈니랜드 개장 연도? 2005년 (2005년 9월 12일)",
+      "후기에서 제시한 젤라토니 베네치아 출신·셸리메이의 최애 인형·도널드 모자 물방울 무늬 답은 확인된 공식 근거가 없어 연습 정답으로 채택하지 않았다."
+    ],
+    "places": [
+      "City Hall",
+      "Main Street, U.S.A."
+    ],
+    "status": "캐릭터 공식 설정·방문 후기 재구성 · 행사/보상은 현장 확인",
+    "sources": [
+      {
+        "title": "Disney Imagineering · Duffy and Friends",
+        "url": "https://sites.disney.com/waltdisneyimagineering/duffys-friends/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "공식 캐릭터 설정"
+      },
+      {
+        "title": "Disney Imagineering · Duffy the Disney Bear",
+        "url": "https://sites.disney.com/waltdisneyimagineering/duffy-the-disney-bear/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "더피 이야기"
+      },
+      {
+        "title": "Cookie 공식 데뷔 안내",
+        "url": "https://secure.cdn2.wdpromedia.com/media/wdpro-hkdl-assets/prod/en-intl/system/images/cookie-makes-her-global-debut-pdf.pdf",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "와플 관련 캐릭터 설정"
+      },
+      {
+        "title": "홍콩 디즈니랜드 연혁",
+        "url": "https://hkcorporate.hongkongdisneyland.com/about/our-company/milestones.html",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "개장일"
+      },
+      {
+        "title": "Momentous Nighttime Spectacular",
+        "url": "https://www.hongkongdisneyland.com/entertainment/momentous-nighttime-spectacular/",
+        "date": null,
+        "visit": null,
+        "checked": "2026-12-16",
+        "note": "현행 공연명"
+      }
+    ]
+  },
+  {
     "id": "medal-machines",
     "title": "기념 메달 기계와 압착 동전의 차이",
     "group": "핀·수집",
@@ -1693,6 +1925,23 @@
         "note": "공식 안내. 별도 게시일·체험일 미표기"
       }
     ]
+  },
+  {
+    "id": "trip-discount-tip",
+    "title": "여행 예약 할인코드 확인",
+    "group": "여행 준비",
+    "summary": "첨부 영상에서 소개한 Trip.com 검색 코드 HK0627은 과거/제휴 프로모션일 수 있다.",
+    "steps": [
+      "Trip.com에서 HK0627을 검색하거나 원래 게시자의 공개 링크를 확인할 수 있지만, 적용 대상·유효기간·최종 결제액을 확인한다.",
+      "기존 티켓이나 호텔이 이미 예약되었다면 불필요하게 취소·재구매하지 않는다."
+    ],
+    "items": [],
+    "facts": [
+      "현재 할인코드 유효성·할인율은 공식 확인하지 못했다."
+    ],
+    "places": [],
+    "status": "첨부 영상 후기 · 현재 유효성 미확인",
+    "sources": []
   },
   {
     "id": "app-and-reentry",
