@@ -128,9 +128,16 @@ function allSections(d){
   bsection('field','날짜별 동선',scheduleKey+days.map(r=>routeSummary(r,true)).join('')),
   bsection('events','공연 시간과 필수 수령처',shows+compact('collectors-fair','facts')+compact('birthday-button','steps',0)+compact('passport-pixar','steps',3)+core(d),'pocket-page'),
   bsection('decisions','상황별 대안과 공항 복귀',shortDecision+compact('hotel-bags','steps')+compact('resort-shuttles','facts')+compact('airport-back','facts'),'pocket-page'),
-  bsection('new-tips','현장 추가 꿀팁',compact('character-meeting-tips','steps',0)+compact('frozen-market','steps',3)+compact('frozen-mini-figurines','steps',0)+compact('show-castle','steps',3)+compact('tree-night','steps',3)+compact('citygate-disney-outlet','steps',0),'pocket-page'),
-  bsection('quiz','아이와 디즈니 퀴즈',compact('disney-quiz','steps',1)+topicSection(byId.get('disney-quiz'),'facts','h4'),'pocket-page'),
-  landPassport(),collectingExperiences(),hotelChapter(d,true)
+  bsection('gifts','입장 후 배지와 수집 미션',[
+ ['타운 스퀘어 시티홀 · 생일과 첫 방문','생일이 전날이거나 이달 초였다면 실제 날짜를 말한다. “We’re celebrating two birthdays this month. Could we get birthday buttons?” 처음이라면 “Do you have My 1st Visit buttons today?” 생일월 허용 범위와 증빙 기준은 미확인이다. 여권은 요청에 대비해 챙긴다. 배지를 옷 앞에 달면 축하 인사를 받을 수도 있다.'],
+ ['핀 교환 · 캐스트 한 명당 최대 2개','기념 버튼과 교환 핀은 다르다. 공식 Pin Trading 로고가 있는 온전한 정품을 준비한다. “Could I see your trading pins?” 직원 랜야드에 없는 디자인으로 하나씩 교환한다. 마개를 끼워 건네고 히든 핀은 직접 찾아본다.'],
+ ['매직 패스포트 · 지도에서 16곳 확인','Main Street Collectibles에서 픽사판 재고·가격·교환 마감부터 묻는다. 출시가 HK$149, 두 권 HK$298. 완성 보상은 픽사 미스터리 메달이다. 후기의 HK$80 원더러스 북과 스티커는 현행 조건으로 확인되지 않았다. 닫힌 카트의 도장은 가까운 매장에 문의한다.'],
+ ['퀴즈와 스티커 · 지나갈 때 한 번만','시티홀 출구 → 메인 스트리트 중간 → 놀이기구 출구 → 야간쇼 뒤 출구가 후기 속 후보지다. 직원이 바쁘지 않을 때 물어본다. 퀴즈 진행과 선물은 보장되지 않는다.']
+ ].map(([k,v])=>`<h3>${k}</h3><p>${v}</p>`).join(''),'pocket-page'),
+  bsection('new-tips','캐릭터와 겨울왕국 체험',topicSection(byId.get('character-meeting-tips'),'steps','h3')+compact('frozen-market','steps',3)+'<p>아렌델 숲에서 스스로 움직이고 눈을 깜박이며 인사하는 올라프 로봇을 만났다는 후기다. 13:30 등장과 통역 지원은 보장되지 않는다. 아렌델에서 당일 회차를 확인하고 13:45 극장 공연과 겹치면 하나만 고른다.</p><h3>겨울왕국 미니 피규어 골라 담기</h3><p>후기 기준 한 통 HK$259, 두 통 HK$518. 스노글로브 가챠와 별개다.</p>'+topicSection(byId.get('frozen-mini-figurines'),'steps','h4'),'pocket-page'),
+  bsection('views','공연 관람과 귀국일 쇼핑','<h3>16:45 퍼레이드 · 후기 후보</h3><p>'+h(byId.get('show-castle').steps[3])+'</p><h3>21:00 모멘터스 · 관람 위치 선택</h3><p>'+h(byId.get('tree-night').steps[3])+' 아이 눈높이에서 가로등과 앞사람에 가리지 않는지 확인한다. 공연 시각은 당일 앱에서 다시 본다.</p><h3>퉁청 시티게이트 · Hong Kong Disneyland Treasures</h3>'+topicSection(byId.get('citygate-disney-outlet'),'steps','h4')+'<h3>예약 할인 후기</h3><p>Trip.com 검색 코드 HK0627은 @tripwithchen 영상에 소개된 제휴 정보다. 유효기간과 적용 여부는 미확인이다.</p>','pocket-page'),
+  bsection('quiz','아이와 디즈니 퀴즈',compact('disney-quiz','steps',1)+'<ol>'+[...byId.get('disney-quiz').facts.slice(0,2),'젤라토니의 출신지는? 이탈리아 베네치아라는 후기 답은 미확인. 대신 특기는 그림 그리기(painting).',...byId.get('disney-quiz').facts.slice(3,5),...byId.get('disney-quiz').facts.slice(6,10),'홍콩 야간쇼 이름은? 현재 Momentous. 후기 속 Disney in the Stars는 과거 공연명이다.',byId.get('disney-quiz').facts[11],'셸리메이가 가장 좋아하는 인형은? 후기 답은 곰 인형(미확인). 셸리메이를 만든 캐릭터는 미니(Minnie Mouse).','도널드 덕 모자의 무늬는? 후기 답은 파란색 물방울무늬(미확인).'].map(q=>'<li>'+h(q)+'</li>').join('')+'</ol>','pocket-page'),
+  landPassport(),collectingExperiences(),hotelChapter(d,true),...maps(d)
  ].filter(s=>s&&s.content);
 
  }
@@ -142,7 +149,7 @@ try{
  const d=await loadData(),ss=allSections(d);
  const toc=ss.length>4&&kind==='full'?`<nav class="toc"><h2>차례</h2><ol>${ss.map(s=>`<li><a href="#${h(s.id)}">${h(s.title)} <span class="toc-page"></span></a></li>`).join('')}</ol></nav>`:'';
  const shortContents=kind==='maps'?'<p class="small">'+ss.map((section,i)=>String(i+1)+' '+h(section.title)).join('　')+'</p>':'';
- book.innerHTML=`<header class="book-head"><p class="book-label">HONG KONG DISNEYLAND</p><h1>${h(bookName)}</h1><p>${priv?'가족용 여행수첩':'홍콩 디즈니랜드 가족 여행수첩'} · 홍콩 현지 시각(HKT) · 자료 확인 ${h(d.audit.checked||'미확인')}</p>${shortContents}</header>${toc}${ss.map(sectionHtml).join('')}`;
+ book.innerHTML=`<header class="book-head"><p class="book-label">HONG KONG DISNEYLAND</p><h1>${h(bookName)}</h1><p>${priv?'가족용 여행수첩':'홍콩 디즈니랜드 가족 여행수첩'} · 홍콩 현지 시각(HKT) · 기본 자료 ${h(d.audit.checked||'미확인')} · 현장 팁 2026-12-16</p>${shortContents}</header>${toc}${ss.map(sectionHtml).join('')}`;
  for(const img of document.images) img.loading='eager';
  await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));
  for (const img of document.querySelectorAll('.facility-photo img')) {

@@ -61,3 +61,11 @@ html[data-kind=pocket] .pocket-page{break-before:page}
  html[data-kind=maps] .passport-table th,html[data-kind=maps] .passport-table td{padding:1mm 2mm}
  html[data-kind=maps] .passport-table li+li{margin-top:.4mm}
 }
+
+@page fieldmap {size:A4 landscape;margin:10mm 12mm 13mm}
+@media print{
+html[data-kind=pocket] .chapter.sheet{page:fieldmap;break-before:page;margin:0;padding:0}
+html[data-kind=pocket] .sheet h2{font-size:12pt;margin:0;padding:0;border:0}
+html[data-kind=pocket] .sheet img.map-sheet{display:block;width:100%;height:163mm;max-height:163mm;object-fit:contain;margin:0}
+html[data-kind=pocket] .sheet .small{font-size:8pt;margin:0}
+}
